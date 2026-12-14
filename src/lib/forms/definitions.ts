@@ -5,7 +5,7 @@
  */
 import { isCountryCode } from "./countries";
 
-export const formTypes = ["industrial", "food", "business", "contact"] as const;
+export const formTypes = ["industrial", "food", "business", "producer", "contact"] as const;
 export type FormType = (typeof formTypes)[number];
 
 export const contactCategories = ["general", "industrial", "food", "business", "partnership", "other"] as const;
@@ -64,6 +64,15 @@ export const formDefinitions: Record<FormType, FieldDef[]> = {
     { ...country, name: "residenceCountry" },
     { name: "service", kind: "select", required: true, maxLength: 20, options: serviceOptions, optionsKey: "service", wide: true },
     { name: "description", kind: "textarea", required: true, maxLength: 3000, wide: true },
+  ],
+  producer: [
+    fullName,
+    companyName,
+    businessEmail,
+    { name: "phone", kind: "text", required: false, maxLength: 40, autoComplete: "tel" },
+    { name: "producerProduct", kind: "text", required: true, maxLength: 200, wide: true },
+    { name: "targetMarket", kind: "text", required: false, maxLength: 160, wide: true },
+    { name: "details", kind: "textarea", required: false, maxLength: 3000, wide: true },
   ],
   contact: [
     fullName,

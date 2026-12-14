@@ -31,6 +31,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
             <li><Link className={linkClass} href={href(locale, "industrial")}>{n.industrial}</Link></li>
             <li><Link className={linkClass} href={href(locale, "food")}>{n.food}</Link></li>
             <li><Link className={linkClass} href={href(locale, "business")}>{n.business}</Link></li>
+            <li><Link className={linkClass} href={href(locale, "producers")}>{n.producers}</Link></li>
           </ul>
         </nav>
 

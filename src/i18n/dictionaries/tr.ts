@@ -21,6 +21,8 @@ const tr: Dictionary = {
     foodShort: "Gıda ve İhracat",
     business: "Türkiye'de İş Hizmetleri",
     businessShort: "İş Hizmetleri",
+    producers: "Üreticiler İçin İhracat Satışı",
+    producersShort: "Üreticiler İçin",
     contact: "İletişim",
     requestQuote: "Teklif İsteyin",
     openMenu: "Menüyü aç",
@@ -135,6 +137,12 @@ const tr: Dictionary = {
         "Lojistik, uygun hizmet sağlayıcılar aracılığıyla koordine edilir",
       ],
       note: "İstanbul'dan çalışır, her pazarı ayrı ayrı değerlendiririz.",
+    },
+    producers: {
+      eyebrow: "Üreticiler İçin",
+      title: "Türkiye'de üretici misiniz?",
+      text: "Türk üreticilerin yurt dışında ithalatçı ve distribütör bulmasına ve ihracat satışlarını artırmasına yardımcı oluyoruz.",
+      cta: "Üreticiler için ihracat satışı",
     },
     cta: {
       title: "Türkiye'de Güvenilir Bir İş Ortağı mı Arıyorsunuz?",
@@ -361,6 +369,60 @@ const tr: Dictionary = {
     },
   },
 
+  producers: {
+    meta: {
+      title: "Türkiye'deki Üreticiler İçin İhracat Satış Geliştirme",
+      description:
+        "Türkiye'deki üreticilerin Körfez, Orta Doğu ve Avrupa'da ithalatçı ve distribütör bulmasına yardımcı oluyor, ihracat siparişlerini teslimata kadar takip ediyoruz.",
+    },
+    hero: {
+      eyebrow: "Üreticiler İçin",
+      title: "Üreticiler İçin İhracat Satış Geliştirme",
+      text: "Siz iyi bir ürün üretiyorsunuz. Biz o ürünü yurt dışında satmanıza yardımcı oluyoruz: Körfez, Orta Doğu ve Avrupa'daki ithalatçı ve distribütörlere.",
+      cta: "Ürünlerinizi Konuşalım",
+    },
+    problem: {
+      title: "İhracat satışları artmıyorsa",
+      points: [
+        "Kapasiteniz var ama yurt dışında alıcınız az",
+        "Katalog ve fiyat listeleri sadece Türkçe",
+        "Fuar ve reklamlardan iletişim geliyor ama siparişe dönüşmüyor",
+        "Ekipte alıcının dilini konuşan ve süreci takip eden kimse yok",
+      ],
+    },
+    servicesTitle: "Sizin için neler yapıyoruz",
+    items: [
+      { title: "İhracata hazır ürün dosyası", text: "Alıcılara gönderilmeye hazır İngilizce, Arapça ve Almanca katalog, fiyat listesi ve ürün sayfaları." },
+      { title: "Distribütör bulma", text: "Hedef pazarlarınızdaki ithalatçı ve distribütörlerle iletişime geçer, ürünlerinizi tanıtırız." },
+      { title: "Numune ve görüşmeler", text: "Numune gönderir, görüşmeleri ayarlar ve alıcı karar verene kadar takip ederiz." },
+      { title: "Teklif ve şartlar", text: "Teklifleri, teslim ve ödeme şartlarını sizinle hazırlar, alıcıyla pazarlık ederiz." },
+      { title: "İlk sipariş ve belgeler", text: "İlk siparişi takip ederiz: proforma, faturalar, çeki listesi ve ihracat belgeleri." },
+      { title: "Tekrar siparişler", text: "İlk konteynerden sonra distribütörü aktif tutar, bir sonraki pazarı ararız." },
+    ],
+    markets: {
+      title: "Pazarlar",
+      text: "Körfez ülkeleri, Orta Doğu ve Avrupa. İngilizce, Arapça ve Türkçe çalışıyoruz.",
+    },
+    example: {
+      title: "Kendi markamız nasıl çalıştığımızı gösteriyor",
+      text: "ZINORA Pirinç Cipsi'ni reçeteden ihracata taşıdık: dört dilde katalog, fiyat listeleri, ihracat belgeleri ve Körfez'de münhasır bir distribütör. Aynı işi sizin ürünleriniz için yapıyoruz.",
+      cta: "ZINORA'yı görün",
+    },
+    steps: {
+      title: "Nasıl başlıyoruz",
+      items: [
+        { title: "Ürünlerinizi tanıyoruz", text: "Ürünlerinize, kapasitenize, ambalajınıza ve fiyatlarınıza bakıyoruz." },
+        { title: "Pazar ve şartlarda anlaşıyoruz", text: "Hedef pazarları birlikte seçiyor, çalışma şeklinde anlaşıyoruz: komisyon, sabit ücret veya ikisi." },
+        { title: "Satışa başlıyoruz", text: "İhracat dosyasını hazırlıyor ve alıcılarla iletişime başlıyoruz." },
+      ],
+    },
+    form: {
+      title: "Ürünlerinizi anlatın",
+      intro: "Şirket adınızı, ürünlerinizi ve ilgilendiğiniz pazarları gönderin. Görüşme ayarlamak için size dönüş yapacağız.",
+      submit: "Gönder",
+    },
+  },
+
   contact: {
     meta: {
       title: "İletişim — ACHIEVE GLOBAL, İstanbul",
@@ -433,6 +495,8 @@ const tr: Dictionary = {
       category: { label: "Talep kategorisi", placeholder: "" },
       subject: { label: "Konu", placeholder: "" },
       message: { label: "Mesaj", placeholder: "" },
+      phone: { label: "Telefon / WhatsApp", placeholder: "+90 5xx xxx xx xx" },
+      producerProduct: { label: "Ürettiğiniz ürünler", placeholder: "örn. bisküvi, gofret, çikolata, atıştırmalık" },
     },
     options: {
       brand: {

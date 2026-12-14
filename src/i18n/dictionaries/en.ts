@@ -19,6 +19,8 @@ const en = {
     foodShort: "Food & Export",
     business: "Business Services in Türkiye",
     businessShort: "Business Services",
+    producers: "Export Sales for Manufacturers",
+    producersShort: "For Manufacturers",
     contact: "Contact",
     requestQuote: "Request a Quote",
     openMenu: "Open menu",
@@ -133,6 +135,12 @@ const en = {
         "Logistics coordinated through appropriate service providers",
       ],
       note: "We work from Istanbul and assess each market case by case.",
+    },
+    producers: {
+      eyebrow: "For Manufacturers",
+      title: "Are you a manufacturer in Türkiye?",
+      text: "We help Turkish manufacturers find importers and distributors abroad and grow their export sales.",
+      cta: "Export sales for manufacturers",
     },
     cta: {
       title: "Looking for a Reliable Business Partner in Türkiye?",
@@ -359,6 +367,60 @@ const en = {
     },
   },
 
+  producers: {
+    meta: {
+      title: "Export Sales Development for Manufacturers in Türkiye",
+      description:
+        "We help manufacturers in Türkiye find importers and distributors in the Gulf, the Middle East and Europe, and follow export orders through to delivery.",
+    },
+    hero: {
+      eyebrow: "For Manufacturers",
+      title: "Export Sales Development for Manufacturers in Türkiye",
+      text: "You make a good product. We help you sell it abroad — to importers and distributors in the Gulf, the Middle East and Europe.",
+      cta: "Let's Talk About Your Products",
+    },
+    problem: {
+      title: "When export sales are not growing",
+      points: [
+        "You have capacity, but few buyers outside Türkiye",
+        "Catalogues and price lists exist only in Turkish",
+        "Fairs and ads bring contacts, but few of them turn into orders",
+        "No one on the team speaks the buyer's language and follows the process",
+      ],
+    },
+    servicesTitle: "What we do for you",
+    items: [
+      { title: "Export-ready product file", text: "Catalogue, price list and product sheets in English, Arabic and German, ready to send to buyers." },
+      { title: "Finding distributors", text: "We contact importers and distributors in your target markets and present your products." },
+      { title: "Samples and meetings", text: "We send samples, arrange meetings and follow up with buyers until they decide." },
+      { title: "Quotations and terms", text: "We prepare quotations, delivery and payment terms with you and negotiate with the buyer." },
+      { title: "First order and documents", text: "We follow the first order: proforma, invoices, packing list and export documents." },
+      { title: "Repeat orders", text: "After the first container, we keep the distributor active and look for the next market." },
+    ],
+    markets: {
+      title: "Markets",
+      text: "The Gulf, the Middle East and Europe. We work in English, Arabic and Turkish.",
+    },
+    example: {
+      title: "Our own brand shows how we work",
+      text: "We took ZINORA Rice Chips from recipe to export: catalogues in four languages, price lists, export documents and an exclusive distributor in the Gulf. We do the same work for your products.",
+      cta: "See ZINORA",
+    },
+    steps: {
+      title: "How we start",
+      items: [
+        { title: "Get to know your products", text: "We look at your products, capacity, packaging and prices." },
+        { title: "Agree on markets and terms", text: "We choose the target markets together and agree how we work: commission, fixed fee or both." },
+        { title: "Start selling", text: "We prepare the export file and start contacting buyers." },
+      ],
+    },
+    form: {
+      title: "Tell us about your products",
+      intro: "Send your company name, your products and the markets you are interested in. We'll get back to you to arrange a meeting.",
+      submit: "Send",
+    },
+  },
+
   contact: {
     meta: {
       title: "Contact ACHIEVE GLOBAL — Istanbul, Türkiye",
@@ -431,6 +493,8 @@ const en = {
       category: { label: "Inquiry category", placeholder: "" },
       subject: { label: "Subject", placeholder: "" },
       message: { label: "Message", placeholder: "" },
+      phone: { label: "Phone / WhatsApp", placeholder: "+90 5xx xxx xx xx" },
+      producerProduct: { label: "Products you manufacture", placeholder: "e.g. biscuits, wafers, chocolate, snacks" },
     },
     options: {
       brand: {

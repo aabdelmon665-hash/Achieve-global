@@ -88,11 +88,27 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       </section>
 
       {/* Divisions */}
-      <section id="divisions" aria-labelledby="divisions-title" className="scroll-mt-20 py-20 lg:py-28">
+      <section id="divisions" aria-labelledby="divisions-title" className="scroll-mt-20 pt-20 pb-12 lg:pt-28 lg:pb-16">
         <div className="container-page">
           <SectionHeading id="divisions-title" title={h.divisions.title} intro={h.divisions.intro} />
           <div className="mt-14">
             <DivisionCards locale={locale} dict={dict} />
+          </div>
+        </div>
+      </section>
+
+      {/* For manufacturers */}
+      <section aria-labelledby="producers-title" className="pb-20 lg:pb-28">
+        <div className="container-page">
+          <div className="on-dark flex flex-col items-start justify-between gap-8 border-s-2 border-gold bg-navy-900 p-8 text-white sm:p-10 lg:flex-row lg:items-center">
+            <div className="max-w-2xl">
+              <p className="eyebrow">{h.producers.eyebrow}</p>
+              <h2 id="producers-title" className="mt-3 text-2xl font-semibold tracking-tight !text-white sm:text-3xl">{h.producers.title}</h2>
+              <p className="mt-3 text-lg leading-relaxed text-white/75">{h.producers.text}</p>
+            </div>
+            <ButtonLink href={href(locale, "producers")} variant="gold" arrow className="shrink-0">
+              {h.producers.cta}
+            </ButtonLink>
           </div>
         </div>
       </section>

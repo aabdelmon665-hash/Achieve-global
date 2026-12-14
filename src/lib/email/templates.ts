@@ -9,6 +9,7 @@ const formTitles: Record<FormType, string> = {
   industrial: "Industrial sourcing inquiry",
   food: "Food export quotation request",
   business: "Business services inquiry",
+  producer: "Manufacturer export-sales inquiry",
   contact: "Website contact form",
 };
 
