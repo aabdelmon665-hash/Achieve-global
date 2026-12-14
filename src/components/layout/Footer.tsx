@@ -74,9 +74,19 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
       <div className="border-t border-line-dark">
         <div className="container-page flex flex-col gap-4 py-6 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
-          <p>
-            © {new Date().getFullYear()} <span dir="ltr">{siteConfig.legalName}</span>. {f.rights}
-          </p>
+          <div className="space-y-1.5">
+            <p>
+              © {new Date().getFullYear()} <span dir="ltr">{siteConfig.legalName}</span>. {f.rights}
+            </p>
+            {(siteConfig.legal.registeredAddress || siteConfig.legal.mersisNumber) && (
+              <p className="text-white/45">
+                {siteConfig.legal.registeredAddress && <span dir="ltr">{siteConfig.legal.registeredAddress}</span>}
+                {siteConfig.legal.mersisNumber && <> · MERSIS <span dir="ltr">{siteConfig.legal.mersisNumber}</span></>}
+                {siteConfig.legal.tradeRegistryNumber && <> · {f.registryLabel} <span dir="ltr">{siteConfig.legal.tradeRegistryNumber}</span></>}
+                {siteConfig.legal.taxOffice && siteConfig.legal.taxNumber && <> · {f.taxLabel} <span dir="ltr">{siteConfig.legal.taxOffice} {siteConfig.legal.taxNumber}</span></>}
+              </p>
+            )}
+          </div>
           <nav aria-label={f.legalTitle}>
             <ul className="flex flex-wrap gap-x-6 gap-y-2">
               <li><Link className="hover:text-white" href={href(locale, "privacy")}>{f.privacy}</Link></li>

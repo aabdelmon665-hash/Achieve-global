@@ -5,8 +5,8 @@ import type { FormType } from "@/lib/forms/definitions";
 import { countryOptions } from "@/lib/forms/countries";
 import { href } from "@/lib/paths";
 import { siteConfig } from "@/config/site";
-import { EmailLink } from "@/components/ui/EmailLink";
 import { InquiryForm } from "./InquiryForm";
+import { RecipientEmail } from "./RecipientEmail";
 
 /** Form block with an explanatory column; used on every inquiry page. */
 export function InquirySection({
@@ -16,6 +16,7 @@ export function InquirySection({
   formType,
   title,
   intro,
+  note,
   submitLabel,
   recipient,
   aside,
@@ -26,6 +27,7 @@ export function InquirySection({
   formType: FormType;
   title: string;
   intro: string;
+  note?: string;
   submitLabel: string;
   recipient: "general" | "exports";
   aside?: ReactNode;
@@ -38,9 +40,15 @@ export function InquirySection({
           <span className="mb-6 block h-px w-12 bg-gold" aria-hidden="true" />
           <h2 id={`${id}-title`} className="text-3xl font-semibold tracking-tight">{title}</h2>
           <p className="mt-5 leading-relaxed text-ink-muted">{intro}</p>
+          {note && <p className="mt-3 text-sm leading-relaxed text-ink-muted">{note}</p>}
           <div className="mt-8 border-t border-line pt-6 text-sm">
-            <p className="text-ink-muted">{recipient === "exports" ? dict.common.exportsInquiries : dict.common.generalInquiries}</p>
-            <EmailLink email={email} className="mt-1 inline-block font-semibold text-navy-900 hover:underline" />
+            <RecipientEmail
+              label={recipient === "exports" ? dict.common.exportsInquiries : dict.common.generalInquiries}
+              email={email}
+              exportsLabel={dict.common.exportsInquiries}
+              exportsEmail={siteConfig.emails.exports}
+              followCategory={formType === "contact"}
+            />
           </div>
           {aside}
         </div>

@@ -35,11 +35,11 @@ export const siteConfig = {
 
   /** Unverified details — keep null until confirmed. */
   legal: {
-    registeredAddress: null as string | null,
-    tradeRegistryNumber: null as string | null,
-    mersisNumber: null as string | null,
-    taxOffice: null as string | null,
-    taxNumber: null as string | null,
+    registeredAddress: "Pınar Mah. 1266. Sk. Ak Tovers-B Blok No: 14C, İç Kapı No: 96, Esenyurt / İstanbul, Türkiye" as string | null,
+    tradeRegistryNumber: "1161932" as string | null,
+    mersisNumber: "0005151196300001" as string | null,
+    taxOffice: "Esenyurt" as string | null,
+    taxNumber: "0051511963" as string | null,
     kepAddress: null as string | null,
   },
   phone: null as string | null,

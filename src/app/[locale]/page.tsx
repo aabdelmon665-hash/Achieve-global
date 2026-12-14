@@ -52,7 +52,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
         <div className="container-page relative grid items-center gap-10 pt-16 pb-12 lg:grid-cols-12 lg:pt-24 lg:pb-16">
           <div className="lg:col-span-7">
             <p className="eyebrow">{h.hero.eyebrow}</p>
-            <h1 className="mt-6 text-[2.5rem] leading-[1.08] font-semibold tracking-tight !text-white sm:text-6xl lg:text-[4.1rem]">
+            <h1 className="mt-6 text-[2.2rem] leading-[1.1] font-semibold tracking-tight !text-white sm:text-5xl lg:text-[3.4rem]">
               {h.hero.title}
             </h1>
             <p className="mt-7 max-w-2xl text-lg leading-relaxed text-white/75 sm:text-xl">{h.hero.text}</p>
@@ -66,24 +66,19 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             </div>
           </div>
           <div className="relative mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none" role="img" aria-label={h.hero.artLabel}>
-            <HeroGlobe label="ISTANBUL" className="h-auto w-full" />
+            <HeroGlobe label={h.hero.mapLabel} className="h-auto w-full" />
           </div>
         </div>
 
         <div className="relative border-t border-line-dark">
           <ul className="container-page grid divide-y divide-line-dark md:grid-cols-3 md:divide-x md:divide-y-0 rtl:md:divide-x-reverse">
-            {divisionLinks.map((d, i) => (
+            {divisionLinks.map((d) => (
               <li key={d.key}>
                 <Link
                   href={href(locale, d.key)}
                   className="group flex items-center justify-between gap-4 py-5 text-sm font-medium text-white/80 transition-colors hover:text-white md:px-6 md:first:ps-0"
                 >
-                  <span className="flex items-center gap-4">
-                    <span className="font-display text-xs font-semibold text-gold" aria-hidden="true">
-                      {["A", "B", "C"][i]}
-                    </span>
-                    {d.label}
-                  </span>
+                  <span>{d.label}</span>
                   <Icon name="arrow" className="h-4 w-4 text-white/40 transition-transform group-hover:translate-x-1 group-hover:text-gold rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
                 </Link>
               </li>
@@ -95,7 +90,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       {/* Divisions */}
       <section id="divisions" aria-labelledby="divisions-title" className="scroll-mt-20 py-20 lg:py-28">
         <div className="container-page">
-          <SectionHeading id="divisions-title" eyebrow={h.divisions.eyebrow} title={h.divisions.title} intro={h.divisions.intro} />
+          <SectionHeading id="divisions-title" title={h.divisions.title} intro={h.divisions.intro} />
           <div className="mt-14">
             <DivisionCards locale={locale} dict={dict} />
           </div>

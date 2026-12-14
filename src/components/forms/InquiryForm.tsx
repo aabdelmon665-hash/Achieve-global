@@ -22,6 +22,10 @@ type Props = {
   countries: { value: string; label: string }[];
 };
 
+export const ZINORA_EVENT = "achieve:zinora-quote";
+export const CATEGORY_EVENT = "achieve:inquiry-category";
+const ZINORA_PRODUCT = "ZINORA Rice Chips";
+
 const inputBase =
   "block w-full rounded-sm border bg-white px-4 py-3 text-[15px] text-charcoal shadow-none transition-colors placeholder:text-ink-muted/60 focus:border-navy-900 focus:outline-none focus:ring-2 focus:ring-navy-900/10";
 
@@ -43,7 +47,33 @@ export function InquiryForm({ formType, locale, labels, submitLabel, privacyHref
     const requested = new URLSearchParams(window.location.search).get("category") ?? "";
     // URL is only readable after mount; static pages cannot know it at build time.
     // eslint-disable-next-line react-hooks/set-state-in-effect
-    if ((contactCategories as readonly string[]).includes(requested)) setDefaultCategory(requested);
+    if ((contactCategories as readonly string[]).includes(requested)) {
+      setDefaultCategory(requested);
+      window.dispatchEvent(new CustomEvent(CATEGORY_EVENT, { detail: requested }));
+    }
+  }, [formType]);
+
+  // ZINORA quote buttons prefill the product and brand on the food form,
+  // either on this page (event) or when arriving with ?product=zinora.
+  useEffect(() => {
+    if (formType !== "food") return;
+    const apply = () => {
+      const form = formRef.current;
+      if (!form) return;
+      const product = form.elements.namedItem("foodProduct") as HTMLInputElement | null;
+      const brand = form.elements.namedItem("brandRequirement") as HTMLSelectElement | null;
+      if (product) product.value = ZINORA_PRODUCT;
+      if (brand) brand.value = "zinora";
+      setErrors((prev) => {
+        const next = { ...prev };
+        delete next.foodProduct;
+        delete next.brandRequirement;
+        return next;
+      });
+    };
+    if (new URLSearchParams(window.location.search).get("product") === "zinora") apply();
+    window.addEventListener(ZINORA_EVENT, apply);
+    return () => window.removeEventListener(ZINORA_EVENT, apply);
   }, [formType]);
 
   useEffect(() => {
@@ -175,7 +205,15 @@ export function InquiryForm({ formType, locale, labels, submitLabel, privacyHref
         );
       case "select":
         return (
-          <select {...common} key={f.name === "category" ? defaultCategory : undefined} defaultValue={f.name === "category" ? defaultCategory : ""}>
+          <select
+            {...common}
+            key={f.name === "category" ? defaultCategory : undefined}
+            defaultValue={f.name === "category" ? defaultCategory : ""}
+            onChange={(e) => {
+              clearError(f.name);
+              if (f.name === "category") window.dispatchEvent(new CustomEvent(CATEGORY_EVENT, { detail: e.target.value }));
+            }}
+          >
             <option value="" disabled>{labels.selectPlaceholder}</option>
             {f.options?.map((o) => (
               <option key={o} value={o}>{optionLabels[f.optionsKey!]?.[o] ?? o}</option>

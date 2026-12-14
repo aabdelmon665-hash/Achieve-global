@@ -24,6 +24,8 @@ export function LegalPage({
     website: siteConfig.url.replace("https://", ""),
     address: siteConfig.legal.registeredAddress ?? ph,
     mersis: siteConfig.legal.mersisNumber ?? ph,
+    registry: siteConfig.legal.tradeRegistryNumber ? `İstanbul ${siteConfig.legal.tradeRegistryNumber}` : ph,
+    tax: siteConfig.legal.taxOffice && siteConfig.legal.taxNumber ? `${siteConfig.legal.taxOffice} ${siteConfig.legal.taxNumber}` : ph,
     privacyEmail: siteConfig.emails.privacy,
     generalEmail: siteConfig.emails.general,
   };

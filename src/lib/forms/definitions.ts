@@ -11,7 +11,7 @@ export type FormType = (typeof formTypes)[number];
 export const contactCategories = ["general", "industrial", "food", "business", "partnership", "other"] as const;
 export type ContactCategory = (typeof contactCategories)[number];
 
-export const brandOptions = ["existing", "privateLabel", "both", "undecided"] as const;
+export const brandOptions = ["zinora", "existing", "privateLabel", "both", "undecided"] as const;
 export const serviceOptions = ["establishment", "marketEntry", "partnerResearch", "professionals", "administrative", "other"] as const;
 
 export type FieldKind = "text" | "email" | "textarea" | "select" | "country" | "date";

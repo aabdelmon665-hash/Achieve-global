@@ -10,6 +10,7 @@ export function PageHero({
   crumbLabel,
   aside,
   children,
+  compact = false,
 }: {
   eyebrow: string;
   title: string;
@@ -18,6 +19,8 @@ export function PageHero({
   crumbLabel: string;
   aside?: ReactNode;
   children?: ReactNode;
+  /** Shorter band, so the content below is reached sooner. */
+  compact?: boolean;
 }) {
   return (
     <section className="on-dark relative overflow-hidden bg-navy-900 text-white">
@@ -31,12 +34,12 @@ export function PageHero({
           maskImage: "linear-gradient(to bottom, black, transparent 85%)",
         }}
       />
-      <div className={`container-page relative grid gap-12 py-14 lg:py-20 ${aside ? "lg:grid-cols-12 lg:items-center" : ""}`}>
+      <div className={`container-page relative grid gap-12 ${compact ? "py-8 lg:py-10" : "py-14 lg:py-20"} ${aside ? "lg:grid-cols-12 lg:items-center" : ""}`}>
         <div className={aside ? "lg:col-span-7" : "max-w-3xl"}>
           <Breadcrumbs items={crumbs} label={crumbLabel} />
-          <p className="eyebrow mt-10">{eyebrow}</p>
-          <h1 className="mt-4 text-4xl font-semibold tracking-tight !text-white sm:text-5xl">{title}</h1>
-          {text && <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75">{text}</p>}
+          <p className={`eyebrow ${compact ? "mt-6" : "mt-10"}`}>{eyebrow}</p>
+          <h1 className={`mt-4 font-semibold tracking-tight !text-white ${compact ? "text-3xl sm:text-4xl" : "text-4xl sm:text-5xl"}`}>{title}</h1>
+          {text && <p className={`${compact ? "mt-3" : "mt-6"} max-w-2xl text-lg leading-relaxed text-white/75`}>{text}</p>}
           {children && <div className="mt-8">{children}</div>}
         </div>
         {aside && <div className="lg:col-span-5">{aside}</div>}

@@ -9,6 +9,8 @@ import { DivisionCards } from "@/components/sections/DivisionCards";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Icon } from "@/components/ui/Icon";
+import { ButtonLink } from "@/components/ui/Button";
+import { href } from "@/lib/paths";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/about">): Promise<Metadata> {
   const locale = await resolveLocale(params);
@@ -72,9 +74,9 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         <div className="container-page">
           <SectionHeading id="principles-title" title={a.principles.title} />
           <ul className="mt-14 grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
-            {a.principles.items.map((p, i) => (
+            {a.principles.items.map((p) => (
               <li key={p.title} className="bg-white p-8">
-                <span className="font-display text-sm font-semibold text-gold-ink" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                <Icon name="check" className="h-5 w-5 text-gold-ink" />
                 <h3 className="mt-4 text-lg font-semibold">{p.title}</h3>
                 <p className="mt-3 leading-relaxed text-ink-muted">{p.text}</p>
               </li>
@@ -83,22 +85,24 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         </div>
       </section>
 
-      <section className="border-t border-line py-20 lg:py-28">
-        <div className="container-page grid gap-14 lg:grid-cols-2">
-          <div>
-            <h2 className="text-3xl font-semibold tracking-tight">{a.relationships.title}</h2>
-            <div className="mt-6 space-y-5 leading-relaxed text-ink-muted">
-              {a.relationships.paragraphs.map((p) => <p key={p}>{p}</p>)}
+      <section aria-labelledby="example-title" className="border-t border-line bg-mist py-20 lg:py-28">
+        <div className="container-page grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <p className="eyebrow">{a.example.eyebrow}</p>
+            <h2 id="example-title" className="mt-4 text-3xl font-semibold tracking-tight">{a.example.title}</h2>
+            <h3 className="mt-8 text-sm font-semibold tracking-[0.14em] text-gold-ink uppercase">{a.example.requestTitle}</h3>
+            <p className="mt-3 text-lg leading-relaxed text-charcoal">{a.example.request}</p>
+            <div className="mt-8">
+              <ButtonLink href={href(locale, "food", "zinora")} variant="outline" arrow>{a.example.cta}</ButtonLink>
             </div>
           </div>
-          <div className="border-s-2 border-gold ps-8 lg:ps-12">
-            <h2 className="text-3xl font-semibold tracking-tight">{a.commitment.title}</h2>
-            <p className="mt-6 leading-relaxed text-ink-muted">{a.commitment.text}</p>
-            <ul className="mt-8 space-y-4">
-              {a.commitment.points.map((p) => (
-                <li key={p} className="flex items-start gap-3">
+          <div className="border-s-2 border-gold bg-white p-8 sm:p-10 lg:col-span-7">
+            <h3 className="text-sm font-semibold tracking-[0.14em] text-gold-ink uppercase">{a.example.deliveredTitle}</h3>
+            <ul className="mt-6 space-y-4">
+              {a.example.delivered.map((item) => (
+                <li key={item} className="flex items-start gap-3">
                   <Icon name="check" className="mt-0.5 h-5 w-5 shrink-0 text-gold-ink" />
-                  <span>{p}</span>
+                  <span className="leading-relaxed">{item}</span>
                 </li>
               ))}
             </ul>

@@ -33,9 +33,10 @@ export default async function QuotePage({ params }: Props) {
         text={q.hero.text}
         crumbs={crumbsFor(locale, dict, "quote", dict.nav.requestQuote)}
         crumbLabel={dict.nav.breadcrumb}
+        compact
       />
 
-      <section className="py-16 lg:py-24">
+      <section className="py-10 lg:py-14">
         <div className="container-page">
           <ul className="grid gap-6 md:grid-cols-3">
             {q.options.map((opt, i) => (
@@ -44,10 +45,10 @@ export default async function QuotePage({ params }: Props) {
                   href={href(locale, keys[i], "inquiry")}
                   className="group flex h-full flex-col border border-line bg-white transition-shadow hover:shadow-xl hover:shadow-navy-900/8"
                 >
-                  <div className="relative aspect-[16/9] overflow-hidden border-b border-line">
+                  <div className="relative aspect-[5/2] overflow-hidden border-b border-line">
                     <DivisionVisual division={keys[i]} locale={locale} />
                   </div>
-                  <div className="flex flex-1 flex-col p-7">
+                  <div className="flex flex-1 flex-col p-6">
                     <h2 className="text-xl font-semibold">{opt.title}</h2>
                     <p className="mt-3 flex-1 leading-relaxed text-ink-muted">{opt.text}</p>
                     <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy-900">

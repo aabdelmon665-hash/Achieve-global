@@ -1,16 +1,14 @@
-/** Numbered grid of service areas used on the division pages. */
+/** Grid of parallel service areas used on the division pages (no numbering: the items are not steps). */
 export function ServiceList({ items }: { items: { title: string; text: string }[] }) {
   return (
-    <ol className="grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-      {items.map((item, i) => (
+    <ul className="grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+      {items.map((item) => (
         <li key={item.title} className="bg-white p-8">
-          <span className="font-display text-sm font-semibold text-gold-ink tabular-nums" aria-hidden="true">
-            {String(i + 1).padStart(2, "0")}
-          </span>
-          <h3 className="mt-4 text-lg font-semibold">{item.title}</h3>
+          <span className="block h-0.5 w-8 bg-gold" aria-hidden="true" />
+          <h3 className="mt-5 text-lg font-semibold">{item.title}</h3>
           <p className="mt-3 leading-relaxed text-ink-muted">{item.text}</p>
         </li>
       ))}
-    </ol>
+    </ul>
   );
 }

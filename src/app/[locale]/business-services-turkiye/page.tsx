@@ -34,7 +34,7 @@ export default async function BusinessPage({ params }: Props) {
         crumbLabel={dict.nav.breadcrumb}
         aside={<DivisionHeroVisual division="business" locale={locale} />}
       >
-        <ButtonLink href="#inquiry" variant="gold" arrow>{dict.common.goToForm}</ButtonLink>
+        <ButtonLink href="#inquiry" variant="gold" arrow>{p.hero.cta}</ButtonLink>
       </PageHero>
 
       <section aria-labelledby="intro-title" className="py-20 lg:py-24">

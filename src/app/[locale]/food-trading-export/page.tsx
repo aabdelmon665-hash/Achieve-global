@@ -13,6 +13,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { InquirySection } from "@/components/forms/InquirySection";
 import { ButtonLink } from "@/components/ui/Button";
 import { ZinoraShowcase } from "@/components/sections/ZinoraShowcase";
+import { Icon } from "@/components/ui/Icon";
 
 type Props = PageProps<"/[locale]/food-trading-export">;
 
@@ -37,38 +38,39 @@ export default async function FoodPage({ params }: Props) {
         crumbLabel={dict.nav.breadcrumb}
         aside={<DivisionHeroVisual division="food" locale={locale} caption={p.showcase.caption} />}
       >
-        <ButtonLink href="#inquiry" variant="gold" arrow>{dict.common.goToForm}</ButtonLink>
+        <ButtonLink href="#inquiry" variant="gold" arrow>{p.hero.cta}</ButtonLink>
       </PageHero>
+
+      <section aria-labelledby="options-title" className="py-16 lg:py-20">
+        <div className="container-page">
+          <h2 id="options-title" className="text-3xl font-semibold tracking-tight">{p.options.title}</h2>
+          <ul className="mt-10 grid gap-6 md:grid-cols-3">
+            {p.options.items.map((opt, i) => (
+              <li key={opt.title}>
+                <a
+                  href={i === 0 ? "#zinora" : "#inquiry"}
+                  className={`group flex h-full flex-col border border-line bg-white p-7 transition-shadow hover:shadow-xl hover:shadow-navy-900/8 ${i === 0 ? "border-t-2 border-t-gold" : "border-t-2 border-t-navy-900"}`}
+                >
+                  <h3 className="text-xl font-semibold">{opt.title}</h3>
+                  <p className="mt-3 flex-1 leading-relaxed text-ink-muted">{opt.text}</p>
+                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-navy-900">
+                    {opt.cta}
+                    <Icon name="arrow" className="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:-scale-x-100 rtl:group-hover:-translate-x-1" />
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       <ZinoraShowcase locale={locale} dict={dict} />
 
-      <section aria-labelledby="intro-title" className="py-20 lg:py-24">
-        <div className="container-page grid gap-10 lg:grid-cols-12">
-          <h2 id="intro-title" className="text-3xl font-semibold tracking-tight lg:col-span-5">{p.intro.title}</h2>
-          <p className="text-lg leading-relaxed text-ink-muted lg:col-span-7">{p.intro.text}</p>
-        </div>
-      </section>
-
-      <section aria-labelledby="services-title" className="pb-20 lg:pb-28">
+      <section aria-labelledby="services-title" className="py-20 lg:py-24">
         <div className="container-page">
           <h2 id="services-title" className="mb-10 text-2xl font-semibold tracking-tight">{p.sectionsTitle}</h2>
           <ServiceList items={p.items} />
-        </div>
-      </section>
-
-      <section aria-labelledby="roles-title" className="border-t border-line bg-mist py-20 lg:py-24">
-        <div className="container-page">
-          <h2 id="roles-title" className="text-3xl font-semibold tracking-tight">{p.distinction.title}</h2>
-          <p className="mt-4 text-lg text-ink-muted">{p.distinction.intro}</p>
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
-            {[p.distinction.traded, p.distinction.manufactured].map((block, i) => (
-              <div key={block.title} className={`border bg-white p-8 ${i === 0 ? "border-t-2 border-line border-t-navy-900" : "border-t-2 border-line border-t-gold"}`}>
-                <h3 className="text-lg font-semibold">{block.title}</h3>
-                <p className="mt-3 leading-relaxed text-ink-muted">{block.text}</p>
-              </div>
-            ))}
-          </div>
-          <div className="mt-8">
+          <div className="mt-10">
             <Notice title={p.compliance.title}>{p.compliance.text}</Notice>
           </div>
         </div>

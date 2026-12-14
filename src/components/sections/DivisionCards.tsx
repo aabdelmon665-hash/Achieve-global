@@ -6,7 +6,6 @@ import { DivisionVisual } from "@/components/art/DivisionVisual";
 import { Icon } from "@/components/ui/Icon";
 
 const keys = ["industrial", "food", "business"] as const;
-const letters = ["A", "B", "C"];
 
 export function DivisionCards({ locale, dict, headingLevel = "h3" }: { locale: Locale; dict: Dictionary; headingLevel?: "h2" | "h3" }) {
   const H = headingLevel;
@@ -19,9 +18,6 @@ export function DivisionCards({ locale, dict, headingLevel = "h3" }: { locale: L
             <article className="group relative flex h-full flex-col border border-line bg-white transition-shadow duration-300 hover:shadow-xl hover:shadow-navy-900/8">
               <div className="relative aspect-[16/10] overflow-hidden border-b border-line">
                 <DivisionVisual division={key} locale={locale} />
-                <span className="absolute start-0 top-0 bg-navy-900 px-3 py-1.5 text-xs font-semibold tracking-widest text-white">
-                  {dict.common.division} {letters[i]}
-                </span>
               </div>
               <div className="flex flex-1 flex-col p-7">
                 <H className="text-xl font-semibold">{item.title}</H>

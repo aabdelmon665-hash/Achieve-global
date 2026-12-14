@@ -51,19 +51,17 @@ export default async function ContactPage({ params }: Props) {
                 <EmailLink email={ch.email} className="mt-5 font-semibold break-all text-navy-900 hover:underline" />
               </li>
             ))}
-            <li className="flex flex-col border border-line p-7">
-              <Icon name="globe" className="h-6 w-6 text-gold-ink" />
-              <h3 className="mt-5 text-base font-semibold">{dict.common.officialWebsite}</h3>
-              <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-muted">{c.websiteText}</p>
-              <a href={siteConfig.url} dir="ltr" className="mt-5 font-semibold text-navy-900 hover:underline">
-                {siteConfig.url.replace("https://", "")}
-              </a>
-            </li>
+            {siteConfig.legal.registeredAddress && (
+              <li className="flex flex-col border border-line p-7">
+                <Icon name="pin" className="h-6 w-6 text-gold-ink" />
+                <h3 className="mt-5 text-base font-semibold">{dict.common.registeredOffice}</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-ink-muted">{c.officeText}</p>
+                <address dir="ltr" className="mt-5 text-sm font-semibold not-italic leading-relaxed text-navy-900 rtl:text-right">
+                  {siteConfig.legal.registeredAddress}
+                </address>
+              </li>
+            )}
           </ul>
-          <p className="mt-8 flex items-center gap-2 text-sm text-ink-muted">
-            <Icon name="pin" className="h-4 w-4 text-gold-ink" />
-            {dict.common.location}
-          </p>
         </div>
       </section>
 

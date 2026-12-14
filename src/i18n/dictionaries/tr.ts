@@ -34,41 +34,39 @@ const tr: Dictionary = {
   common: {
     learnMore: "Detaylı Bilgi",
     requestQuote: "Teklif İsteyin",
-    exploreServices: "Hizmetlerimizi İnceleyin",
+    exploreServices: "Neler Yaptığımızı Görün",
     contactTeam: "Ekibimizle İletişime Geçin",
     generalInquiries: "Genel talepler",
     exportsInquiries: "İhracat ve gıda ticareti",
     officialWebsite: "Resmî web sitesi",
     location: "İstanbul, Türkiye",
-    division: "Bölüm",
-    goToForm: "Talep formuna git",
+    registeredOffice: "Kayıtlı adres",
     lastUpdated: "Son güncelleme",
   },
 
   home: {
     hero: {
-      eyebrow: "İstanbul · Türkiye",
-      title: "İşletmeleri Buluşturuyor, Küresel Ticareti Mümkün Kılıyoruz.",
-      text: "ACHIEVE GLOBAL; ticaret koordinasyonu, endüstriyel tedarik, gıda ihracatı ve Türkiye'de seçili iş hizmetleriyle uluslararası işletmelere destek olur.",
-      artLabel: "Türkiye'den uzanan ticaret rotalarını gösteren çizim",
+      eyebrow: "İSTANBUL · TÜRKİYE",
+      title: "Türkiye'de Endüstriyel Tedarik, Gıda İhracatı ve İş Hizmetleri",
+      text: "Türkiye'den neye ihtiyacınız olduğunu bize yazın: endüstriyel ürün, ihracat için gıda veya şirket kurulumunda destek. Seçenekleri kontrol eder, sonraki adımlarla size döneriz.",
+      artLabel: "Türkiye merkezli dünya haritası; İstanbul işaretli, Avrupa, Orta Doğu ve Afrika'ya ticaret rotaları",
+      mapLabel: "İSTANBUL",
     },
     divisions: {
-      eyebrow: "Faaliyet Alanlarımız",
-      title: "Üç faaliyet alanı, tek muhatap",
-      intro:
-        "Her bölüm farklı bir ticari ihtiyaca odaklanır; böylece talepler en baştan doğru bağlamla ele alınır.",
+      title: "Neler Yapıyoruz",
+      intro: "İhtiyacınızı bize gönderin. Tedarikçi veya iş ortaklarıyla görüşür, mevcut seçenekleri karşılaştırır ve size net bir teklifle döneriz.",
       items: [
         {
           title: "Endüstriyel Ticaret ve Tedarik",
-          text: "Endüstriyel ürünler, makine ve ekipman, çelik ve metaller için tedarik koordinasyonu; alıcıları uygun tedarikçilerle buluşturma ve ticari sürece destek.",
+          text: "Türk tedarikçilerden makine, çelik ve endüstriyel malzeme; teklifler karşılaştırılır, teslim şartları netleştirilir.",
         },
         {
           title: "Gıda Ticareti ve İhracat",
-          text: "Türkiye'den paketli gıda ve atıştırmalık ürünlerin ticareti ve ihracat koordinasyonu; bağımsız üreticilerin ürettiği özel marka (private label) fırsatları dahil.",
+          text: "Kendi markamız ZINORA Pirinç Cipsi, Türk üreticilerden paketli gıdalar ve sizin markanızla üretilen ürünler.",
         },
         {
           title: "Türkiye'de İş Hizmetleri",
-          text: "Türkiye pazarını değerlendiren uluslararası girişimci ve şirketlere, yetkin profesyonellerle koordineli olarak seçili idari ve ticari destek.",
+          text: "Pazar araştırması, yerel iş ortakları ve Türkiye'de şirket kurmanın pratik adımları.",
         },
       ],
     },
@@ -113,8 +111,8 @@ const tr: Dictionary = {
           text: "Rolümüz ihtiyaca göre şekillenir: tek bir fiyat talebinden süreklilik arz eden bir tedarikin koordinasyonuna kadar.",
         },
         {
-          title: "Birden fazla faaliyet alanı",
-          text: "Endüstriyel, gıda ve iş hizmetleri ihtiyaçları tek bir şirketle görüşülebilir.",
+          title: "Farklı ihtiyaçlar için tek ekip",
+          text: "Endüstriyel tedarik, gıda ihracatı ve iş hizmetleri aynı ekiple görüşülebilir.",
         },
         {
           title: "Teknik özelliklere özen",
@@ -136,7 +134,7 @@ const tr: Dictionary = {
         "B2B odak: ithalatçılar, distribütörler, üreticiler ve endüstriyel alıcılar",
         "Lojistik, uygun hizmet sağlayıcılar aracılığıyla koordine edilir",
       ],
-      note: "Türkiye dışında ofisimiz bulunmamaktadır. Her pazardaki fırsatlar ayrı ayrı değerlendirilir.",
+      note: "İstanbul'dan çalışır, her pazarı ayrı ayrı değerlendiririz.",
     },
     cta: {
       title: "Türkiye'de Güvenilir Bir İş Ortağı mı Arıyorsunuz?",
@@ -148,18 +146,18 @@ const tr: Dictionary = {
     meta: {
       title: "Hakkımızda — İstanbul Merkezli Ticaret Şirketi",
       description:
-        "Uluslararası ticaret, endüstriyel tedarik, gıda ticareti ve seçili iş hizmetlerine odaklanan İstanbul merkezli limited şirket ACHIEVE GLOBAL hakkında bilgi edinin.",
+        "Türkiye'de endüstriyel tedarik, gıda ihracatı ve iş hizmetleri sunan İstanbul merkezli limited şirket ACHIEVE GLOBAL hakkında bilgi edinin.",
     },
     hero: {
       eyebrow: "Hakkımızda",
       title: "Uluslararası iş için kurulmuş, Türkiye merkezli bir şirket",
-      text: "ACHIEVE GLOBAL; uluslararası ticaret, endüstriyel tedarik, gıda ticareti, ihracat koordinasyonu ve seçili iş hizmetlerine odaklanan Türkiye merkezli bir şirkettir.",
+      text: "ACHIEVE GLOBAL; Türkiye'de endüstriyel tedarik, gıda ihracatı ve iş hizmetleri sunan İstanbul merkezli bir şirkettir.",
     },
     overview: {
       title: "Şirket profili",
       paragraphs: [
-        "Açık iletişim, pratik koordinasyon ve uzun vadeli profesyonel ilişkiler aracılığıyla ticari ihtiyaçları uygun iş fırsatlarıyla buluşturmayı amaçlıyoruz.",
-        "ACHIEVE GLOBAL, İstanbul'da kurulu bir limited şirkettir. Ticaret ve koordinasyon ortağı olarak çalışırız: bağımsız üreticiler, tedarikçiler ve hizmet sağlayıcılarla iş birliği yapar, onların kabiliyetlerini kendimize ait gibi sunmayız.",
+        "Uluslararası alıcı ve şirketlerin Türkiye'den ihtiyaç duyduklarına ulaşmasına yardımcı oluruz: doğru tedarikçi, net bir teklif ve sonraki adımlar için pratik bir plan.",
+        "ACHIEVE GLOBAL, İstanbul'da kayıtlı bir limited şirkettir. Türkiye'deki üretici, tedarikçi ve yetkili profesyonellerle çalışırız; ZINORA atıştırmalık markası da şirketimize aittir.",
       ],
     },
     facts: {
@@ -168,38 +166,37 @@ const tr: Dictionary = {
         { label: "Ticaret unvanı", value: "ACHIEVE GLOBAL DANIŞMANLIK VE DIŞ TİCARET LİMİTED ŞİRKETİ" },
         { label: "Şirket türü", value: "Limited Şirket, Türkiye" },
         { label: "Merkez", value: "İstanbul, Türkiye" },
-        { label: "Faaliyetler", value: "Uluslararası ticaret, endüstriyel tedarik, gıda ticareti ve ihracat, iş hizmetleri" },
+        { label: "Diller", value: "İngilizce, Türkçe, Arapça" },
+        { label: "Faaliyetler", value: "Endüstriyel tedarik, gıda ticareti ve ihracat, iş hizmetleri" },
       ],
     },
     divisions: {
-      title: "Faaliyet alanlarımız",
-      intro: "Üç ayrı bölüm, farklı türdeki ticari ihtiyaçlara doğru odakla hizmet vermemizi sağlar.",
+      title: "Neler yapıyoruz",
+      intro: "Türkiye'de endüstriyel tedarik, gıda ihracatı ve iş hizmetleri.",
     },
     principles: {
-      title: "Çalışma ilkelerimiz",
+      title: "Müşterilerimizle nasıl çalışırız",
       items: [
-        { title: "Şeffaflık", text: "Her işlemdeki rolümüzü ve her ürün ya da hizmeti kimin ürettiğini, tedarik ettiğini veya sunduğunu açıkça belirtiriz." },
-        { title: "Doğruluk", text: "Teknik özellikleri, miktarları ve şartları yazılı olarak teyit eder; doğrulayamadığımız konularda söz vermeyiz." },
-        { title: "Hızlı ve özenli dönüş", text: "Yardımcı olamayacağımız durumlar dahil, her talebe değerlendirilmiş bir yanıt veririz." },
-        { title: "Mevzuata uyum", text: "Geçerli ticaret, ihracat ve veri koruma kurallarına uygun çalışır, iş ortaklarımızdan da aynısını bekleriz." },
+        { title: "Net roller", text: "Çalışmaya başlamadan önce rolümüzü, kapsamı, varsa ücretleri ve her ürünü kimin ürettiğini veya tedarik ettiğini açıklarız." },
+        { title: "Yazılı teyit", text: "Teknik özellikler, miktarlar ve şartlar sipariş öncesinde yazılı olarak teyit edilir." },
+        { title: "Dürüst yanıtlar", text: "Her talebe bulunabilirlik, süre ve sınırlar hakkında düşünülmüş bir yanıt veririz; yardımcı olamadığımızda da." },
+        { title: "Gizlilik", text: "Ticari bilgileriniz gizli tutulur ve yalnızca talebinizin gerektirdiği taraflarla paylaşılır." },
       ],
     },
-    relationships: {
-      title: "Müşteri ilişkilerine yaklaşımımız",
-      paragraphs: [
-        "Çözüm önermeden önce müşterimizin işini anlamayı tercih ederiz. Bir tedarik talebi, ihracat sorusu veya pazara giriş konusu; her biri dinlemek ve netleştirmekle başlar.",
-        "İlişkilerimizi uzun vadeli kurarız: Müşterimizin çıkarına olmayan bir fırsata girmektense o fırsatı geri çevirmeyi tercih ederiz.",
+    example: {
+      eyebrow: "Çalışmamızdan bir örnek",
+      title: "ZINORA Pirinç Cipsi — reçeteden ihracata",
+      requestTitle: "İhtiyaç",
+      request: "Türkiye'de kendi markamızla üretilen, Avrupa ve Körfez'deki ithalatçılara satışa hazır sağlıklı bir pirinç cipsi.",
+      deliveredTitle: "Teslim ettiklerimiz",
+      delivered: [
+        "Türkiye'de bir üretim ortağı ve 60 g pakette dört lezzet",
+        "Ürün adı Türkçe ve İngilizce yazılı ambalaj tasarımı",
+        "İngilizce, Almanca, Türkçe ve Arapça ihracat katalogları ve fiyat listeleri",
+        "Dört dilde proforma fatura, ticari fatura ve çeki listesi şablonları",
+        "Körfez'deki bir ithalatçıyla münhasır distribütörlük anlaşması",
       ],
-    },
-    commitment: {
-      title: "Taahhüdümüz",
-      text: "Her iş birliğinde profesyonel iletişime ve şeffaf ticari koordinasyona bağlıyız.",
-      points: [
-        "Çalışmaya başlamadan önce rolümüzün, kapsamın ve varsa ücretlerin açıkça belirtilmesi",
-        "Gereksinimlerin ve mutabık kalınan şartların yazılı teyidi",
-        "Ticari bilgilerin gizliliğine saygı",
-        "Erişilebilirlik, süre ve sınırlamalar konusunda dürüst iletişim",
-      ],
+      cta: "ZINORA'yı gıda sayfasında görün",
     },
   },
 
@@ -207,99 +204,108 @@ const tr: Dictionary = {
     meta: {
       title: "Türkiye'de Endüstriyel Tedarik, Makine ve Çelik Ticareti",
       description:
-        "İstanbul'dan endüstriyel ürün tedariki, makine ve ekipman tedariki, çelik ve metal ticareti ile teklif (RFQ) koordinasyonu. Endüstriyel tedarik talebinizi iletin.",
+        "İstanbul'dan endüstriyel ürün tedariki, makine ve ekipman tedariki, çelik ve metal ticareti ve tedarikçi teklifleri. Endüstriyel teklif isteyin.",
     },
     hero: {
-      eyebrow: "A Bölümü",
+      eyebrow: "Endüstriyel Tedarik",
       title: "Endüstriyel Ticaret ve Tedarik Çözümleri",
-      text: "İşletmelerin endüstriyel tedarik fırsatlarını değerlendirmesine, potansiyel tedarikçileri belirlemesine ve uluslararası B2B ticaret ihtiyaçlarını koordine etmesine yardımcı oluruz.",
+      text: "Türkiye'deki tedarikçilerden makine, çelik ve endüstriyel malzeme; teknik özelliklerinize göre.",
+      cta: "Endüstriyel Teklif İsteyin",
     },
     intro: {
-      title: "Üretici değil, ticaret ve tedarik ortağı",
-      text: "ACHIEVE GLOBAL'in fabrikası bulunmamaktadır. Nitelikli tedarikçiler ile uluslararası alıcılar arasındaki işlemleri koordine ederiz: gereksinimleri netleştirir, potansiyel kaynakları belirler, teklifleri koordine eder ve teslimat organizasyonuna kadar ticari süreci destekleriz.",
+      title: "Türkiye'deki tedarik ortağınız",
+      text: "Endüstriyel alıcıların makine, çelik ve endüstriyel malzeme için tedarikçi bulmasına, teklifleri karşılaştırmasına ve teslim şartlarını netleştirmesine yardımcı oluruz.",
     },
-    sectionsTitle: "Koordine edebildiklerimiz",
+    sectionsTitle: "Nasıl yardımcı olabiliriz",
     items: [
       {
-        title: "Endüstriyel ürün tedariki",
-        text: "Teknik özelliklerinize göre endüstriyel bileşenler, malzemeler ve mamul ürünler için potansiyel tedarikçilerin belirlenmesi.",
+        title: "Endüstriyel ürünler",
+        text: "Teknik özelliklerinize uyan bileşen, malzeme ve mamul ürünler için tedarikçi buluruz.",
       },
       {
         title: "Makine ve ekipman",
-        text: "Makine, üretim ekipmanı ve yedek parça tedarik koordinasyonu; tedarikçi bilgilerinin ön incelemesi dahil.",
+        text: "Üretim makinesi, ekipman ve yedek parça tedarik eder, karar vermeden önce tedarikçi bilgilerini kontrol ederiz.",
       },
       {
         title: "Çelik ve metaller",
-        text: "Kalite sınıfları, standartlar, ölçüler ve üretici belgelerine dikkat ederek çelik ve metal ürünlerinin ticaret ve tedarik koordinasyonu.",
+        text: "Çelik ve metal ürünleri istediğiniz kalite, standart ve ölçüde, üretici belgeleriyle tedarik ederiz.",
       },
       {
-        title: "Tedarikçi ve ürün talepleri",
-        text: "Mevcut bilgiler, kapasite göstergeleri ve dokümanlar temelinde tedarikçilerin ön tespiti ve değerlendirmesi.",
+        title: "Tedarikçi teklifleri",
+        text: "Tedarikçi tekliflerini fiyat, teslim süresi ve teslim şartlarına göre karşılaştırırız.",
       },
       {
-        title: "Teklif talebi (RFQ) koordinasyonu",
-        text: "Teklif taleplerinin hazırlanması ve koordinasyonu, tekliflerin karşılaştırılması ve ticari ile teknik şartların netleştirilmesi.",
+        title: "Tedarikçi kontrolü",
+        text: "Kimden satın aldığınızı bilmeniz için tedarikçi bilgilerini, kapasitesini ve belgelerini inceleriz.",
       },
       {
-        title: "Uluslararası ticaret koordinasyonu",
-        text: "Ticari müzakere, ithalat ve ihracat koordinasyonu ile uygun lojistik firmaları aracılığıyla sevkiyat organizasyonuna destek.",
+        title: "Sevkiyat koordinasyonu",
+        text: "İhracat evrakını ve sevkiyatı teslimata kadar lojistik firmalarıyla koordine ederiz.",
       },
     ],
-    notice:
-      "Ürün bulunabilirliği, fiyatlar ve teslim süreleri tedarikçilere ve piyasa koşullarına bağlıdır. Talep göndermek, istenen ürünün tedarik edilebileceğini garanti etmez; yardımcı olamayacağımız durumlarda bunu açıkça bildiririz.",
     form: {
-      title: "Endüstriyel talep gönderin",
-      intro: "Mümkün olduğunca fazla ayrıntı paylaşın. Teknik çizim veya veri sayfalarını yanıtımızın ardından e-postayla iletebilirsiniz.",
-      submit: "Endüstriyel Talebi Gönder",
+      title: "Endüstriyel teklif isteyin",
+      intro: "Teknik özellikleri, miktarı ve varış yerini bize gönderin. Tedarikçilerle bulunabilirliği kontrol eder, sonraki adımlarla size döneriz.",
+      note: "Teknik çizim veya veri sayfalarını ilk yanıtımızdan sonra e-postayla gönderebilirsiniz.",
+      submit: "Endüstriyel Teklif İsteyin",
     },
   },
 
   food: {
     meta: {
-      title: "Türkiye'den Gıda ve Atıştırmalık İhracatı — Özel Marka Koordinasyonu",
+      title: "Türkiye'den Gıda ve Atıştırmalık İhracatı — ZINORA, Paketli Gıda, Özel Marka",
       description:
-        "Türkiye'den paketli gıda ve atıştırmalık ticareti ve ihracatı, bağımsız üreticilerle özel marka (private label) koordinasyonu, distribütör ve ithalatçı talepleri. İhracat teklifi isteyin.",
+        "İthalatçı ve distribütörler için ZINORA Pirinç Cipsi, Türk üreticilerden paketli gıdalar ve özel marka ürün ihracatı. İhracat teklifi isteyin.",
     },
     hero: {
-      eyebrow: "B Bölümü",
+      eyebrow: "Gıda ve İhracat",
       title: "Türkiye'den Gıda Ticareti ve İhracat",
-      text: "Paketli gıdalar, atıştırmalıklar, özel marka ürünler ve uluslararası dağıtımla ilgili ticari fırsatları koordine ederiz.",
+      text: "İthalatçı, distribütör ve perakendeciler için: ZINORA markamız, Türk tedarikçilerden paketli gıdalar veya kendi markanızla üretilen ürünler.",
+      cta: "İhracat Teklifi İsteyin",
+    },
+    options: {
+      title: "Neler sipariş edebilirsiniz",
+      items: [
+        { title: "ZINORA ürünleri", text: "Kendi markamız; dört lezzette patlatılmış pirinç cipsi, ihracata uygun ambalaj ve belgelerle.", cta: "ZINORA'yı görün" },
+        { title: "Türk tedarikçilerden paketli gıdalar", text: "Türkiye'deki üreticilerden, pazarınızın gerekliliklerine göre seçilen atıştırmalık ve paketli gıdalar.", cta: "İhracat Teklifi İsteyin" },
+        { title: "Kendi markanız (özel marka)", text: "Türk üreticilerin sizin markanızla ürettiği ürünler; reçeteden ambalaj tasarımına kadar.", cta: "İhracat Teklifi İsteyin" },
+      ],
     },
     showcase: {
       eyebrow: "Kendi ürün markamız",
-      title: "ZINORA Rice Chips",
-      text: "ZINORA, kendi atıştırmalık markamızdır. ZINORA Rice Chips (pirinç cipsi) ile ilgilenen ithalatçı, distribütör ve perakendeciler ihracat teklifi isteyebilir. Ürün bilgileri ve belgeler talep üzerine paylaşılır.",
+      title: "ZINORA Pirinç Cipsi",
+      text: "Türkiye'de üretilen, dört lezzette patlatılmış üçgen pirinç cipsi. Dört lezzet tek konteynerde birleştirilebilir.",
       cta: "ZINORA için teklif isteyin",
-      caption: "ZINORA Rice Chips — paketleme hattı",
+      catalogue: "Kataloğu indirin (PDF)",
+      website: "zinora.com.tr'yi ziyaret edin",
+      caption: "ZINORA Pirinç Cipsi — paketleme hattı",
+      flavoursTitle: "Lezzetler",
+      flavours: ["Barbekü", "Bal & Hardal", "Peynir & Acı Biber", "Kekik & Zeytin"],
+      specsTitle: "Ürün ve ambalaj bilgileri",
+      specs: [
+        { label: "Ürün", value: "Pirinç cipsi — patlatılmış, üçgen form" },
+        { label: "Net ağırlık", value: "Paket başına 60 g" },
+        { label: "Paket ölçüsü", value: "18 × 26 cm" },
+        { label: "Koli", value: "10 paket" },
+        { label: "Palet", value: "88 koli" },
+        { label: "40 ft konteyner", value: "24 palet · 2.112 koli · 21.120 paket" },
+        { label: "Karışık yükleme", value: "Dört lezzet tek konteynerde" },
+        { label: "Ürün sertifikaları", value: "Helal · Glutensiz · GDO'suz (ZINORA Pirinç Cipsi)" },
+        { label: "Menşei", value: "Türkiye'de üretilmiştir" },
+      ],
+      specsNote: "İçindekiler, alerjenler, besin değerleri ve raf ömrü her paketin üzerinde yazılıdır ve teklifle birlikte gönderdiğimiz ürün özellik belgesinde yer alır.",
+      orderNote: "Minimum sipariş ve hazırlık süresi seçtiğiniz lezzet ve ambalaja göre değişir; teklifte belirlenir.",
     },
-    intro: {
-      title: "Türk gıda üreticilerini uluslararası alıcılarla buluşturuyoruz",
-      text: "Türkiye'den paketli gıda ve atıştırmalık ürün arayan ithalatçı, distribütör ve perakendecilerle çalışır; bir ihracat işlemindeki ticari, ambalaj ve doküman adımlarını koordine ederiz.",
-    },
-    sectionsTitle: "Faaliyet alanları",
+    sectionsTitle: "Siparişinize nasıl destek oluyoruz",
     items: [
-      { title: "Paketli gıda ve atıştırmalık ticareti", text: "Türkiye'deki üreticilerden temin edilen paketli gıda ve atıştırmalık ürünlerin ticareti." },
-      { title: "İhracat fırsatları", text: "Uluslararası pazarlardaki ithalatçı ve distribütörler için ihracat işlemlerinin koordinasyonu." },
-      { title: "Özel marka koordinasyonu", text: "Sizin markanızla üretim yapan bağımsız üreticilerle özel marka ürün geliştirme sürecinin koordinasyonu." },
-      { title: "Distribütör ve ithalatçı talepleri", text: "Ürünleri ve tedarik şartlarını değerlendiren distribütör ve ithalatçılar için tek muhatap." },
-      { title: "Ambalaj ve ürün özellikleri koordinasyonu", text: "Reçete, ambalaj formatı, etiket dilleri ve raf ömrü gereksinimlerinin üreticilerle netleştirilmesi." },
-      { title: "İhracat dokümantasyonu koordinasyonu", text: "Ticari ve ihracat belgelerinin üreticiler, nakliyeciler ve gümrük müşavirleriyle koordinasyonu." },
+      { title: "Ürün özellikleri ve ambalaj", text: "Reçete, ambalaj formatı, etiket dilleri ve raf ömrünü üretimden önce üreticiyle netleştiririz." },
+      { title: "Numuneler", text: "Sipariş vermeden önce tat ve kaliteyi kontrol etmeniz için numune gönderilir." },
+      { title: "İhracat belgeleri", text: "Ticari ve ihracat belgelerini üretici, nakliyeci ve gümrük müşaviriyle hazırlarız." },
+      { title: "Yükleme ve sevkiyat", text: "Koli, palet ve konteyner yüklemesini planlar, Türkiye'den sevkiyatı koordine ederiz." },
     ],
-    distinction: {
-      title: "Ürünü kim üretiyor",
-      intro: "Her işlemde tarafların rollerini açık tutarız.",
-      traded: {
-        title: "ACHIEVE GLOBAL'in ticaretini yaptığı ürünler",
-        text: "ACHIEVE GLOBAL ticaret şirketi olarak hareket eder: üreticilerden satın alır veya tedariki koordine eder; alıcıya satış yapar veya alıcıyla koordinasyonu sağlar.",
-      },
-      manufactured: {
-        title: "Bağımsız üretim ortaklarının ürettiği ürünler",
-        text: "Özel marka üretim dahil tüm üretim bağımsız fabrikalar tarafından gerçekleştirilir. Bu fabrikaların adı, tesisi ve sorumlulukları işlemin gerektirdiği ölçüde alıcıyla paylaşılır.",
-      },
-    },
     compliance: {
       title: "Sertifikalar ve pazar gereklilikleri",
-      text: "Sertifikalar (örneğin helal, ISO veya gıda güvenliği sertifikaları) ve belirli bir hedef pazarın mevzuatına uygunluk, ürüne ve üreticiye göre değişir. Sipariş öncesinde her ürün için ilgili belgeleri teyit eder ve paylaşırız; doğrulanmamış bir sertifikayı asla varsaymayız.",
+      text: "Hedef pazarınızı ve sertifika gerekliliklerinizi bize bildirin. Hangi belgelerin ürünü veya üretim tesisini kapsadığını teyit eder, mevcut kopyaları sipariş öncesinde paylaşırız.",
     },
     catalog: {
       title: "Ürün kataloğu",
@@ -310,33 +316,34 @@ const tr: Dictionary = {
     },
     form: {
       title: "İhracat teklifi isteyin",
-      intro: "Ne aradığınızı ve ürünlerin nerede satılacağını bize bildirin. Talepler ihracat ekibimiz tarafından değerlendirilir.",
-      submit: "İhracat Teklifi İste",
+      intro: "Ürünü, miktarı ve hedef pazarı bize yazın. İhracat ekibimiz fiyat, şartlar ve sonraki adımlarla size döner.",
+      submit: "İhracat Teklifi İsteyin",
     },
   },
 
   business: {
     meta: {
-      title: "Türkiye'de İş Hizmetleri ve Pazara Giriş Desteği",
+      title: "Türkiye'de İş Hizmetleri — Pazar Araştırması, İş Ortakları, Şirket Kuruluşu",
       description:
-        "Türkiye'deki uluslararası şirket ve girişimcilere seçili idari ve ticari destek: şirket kuruluş koordinasyonu, pazar araştırması, iş ortağı araştırması ve bağımsız profesyonellerle koordinasyon.",
+        "Türkiye'de pazar araştırması, yerel iş ortağı araştırması ve şirket kuruluş koordinasyonu; yetkili mali müşavir, avukat ve tercümanlarla birlikte.",
     },
     hero: {
-      eyebrow: "C Bölümü",
-      title: "Türkiye'de İş Hizmetleri ve Ticari Destek",
-      text: "Uluslararası girişimci ve işletmeler için, yürürlükteki mevzuat ve her iş birliğinde belirlenen kapsam çerçevesinde seçili idari ve ticari hizmetleri koordine ederiz.",
+      eyebrow: "İş Hizmetleri",
+      title: "Türkiye'de İş Hizmetleri",
+      text: "Şirketlerin Türkiye pazarını araştırmasına, yerel iş ortakları bulmasına ve şirket kurmanın pratik adımlarını koordine etmesine yardımcı oluruz.",
+      cta: "Projenizi Konuşalım",
     },
     intro: {
-      title: "Türkiye'de iş yapmak için pratik destek",
-      text: "Uluslararası şirketler, seçenekleri anlamak, muhatap bulmak ve pratik adımları organize etmek için çoğu zaman yerel bir ortağa ihtiyaç duyar. Bu koordinasyonu sağlarız; hizmetlerine ihtiyaç duyulan durumlarda yetkili mali müşavir, avukat, tercüman ve diğer profesyonellerle birlikte çalışırız.",
+      title: "Türkiye'deki planlarınız için yerel bir ekip",
+      text: "İşi organize eder, sizi İngilizce, Türkçe veya Arapça bilgilendiririz. Mevzuata tabi adımları yetkili mali müşavir, avukat ve yeminli tercümanlar yürütür.",
     },
-    sectionsTitle: "Koordine edebileceğimiz hizmetler",
+    sectionsTitle: "Nasıl Yardımcı Olabiliriz",
     items: [
-      { title: "Şirket kuruluş koordinasyonu", text: "Şirket kuruluşunun pratik adımlarının, düzenlenmiş işlemleri yürüten yetkili profesyonellerle birlikte koordinasyonu." },
-      { title: "İş araştırması ve pazara giriş desteği", text: "Kararlarınızı desteklemek amacıyla sektörler, olası satış kanalları ve genel pazar koşulları hakkında araştırma." },
-      { title: "Tedarikçi ve iş ortağı araştırması", text: "Türkiye'deki potansiyel tedarikçi, distribütör ve iş ortaklarının belirlenmesi." },
-      { title: "Bağımsız profesyonellerle koordinasyon", text: "Bağımsız mali müşavirler, avukatlar, yeminli tercümanlar ve diğer yetkin hizmet sağlayıcılarla tanıştırma ve koordinasyon." },
-      { title: "Genel idari destek", text: "Belirlenen kapsam dahilinde uluslararası müşterilere genel bilgilendirme ve idari yardım." },
+      { title: "Şirket kuruluş koordinasyonu", text: "Şirket kuruluşunun pratik adımlarını organize ederiz. Hukuki ve vergisel belgeleri yetkili avukat ve mali müşavirler hazırlar ve sunar." },
+      { title: "Pazar araştırması", text: "Nereden başlayacağınıza karar verebilmeniz için Türkiye'deki sektörünüzü, satış kanallarını ve rakipleri araştırırız." },
+      { title: "Tedarikçi ve iş ortağı araştırması", text: "Türkiye'deki potansiyel tedarikçi, distribütör ve iş ortaklarını bulur ve onlarla iletişime geçeriz." },
+      { title: "Profesyonellerle tanıştırma", text: "Sizi bağımsız mali müşavir, avukat ve yeminli tercümanlarla tanıştırır, çalışmalarını koordine ederiz." },
+      { title: "İdari destek", text: "Belirlenen kapsam dahilinde günlük idari işlerde yardımcı oluruz." },
     ],
     disclaimer: {
       title: "Önemli bilgilendirme",
@@ -348,9 +355,9 @@ const tr: Dictionary = {
       ],
     },
     form: {
-      title: "İş hizmetleri talebi gönderin",
+      title: "Projenizi konuşalım",
       intro: "Durumunuzu ve hangi konuda destek istediğinizi kısaca açıklayın. Sunabileceğimiz seçeneklerle size dönüş yaparız.",
-      submit: "Talebi Gönder",
+      submit: "Projenizi Konuşalım",
     },
   },
 
@@ -368,7 +375,7 @@ const tr: Dictionary = {
     channelsTitle: "Bize doğrudan yazın",
     generalText: "Genel, endüstriyel tedarik, iş hizmetleri ve iş birliği talepleri.",
     exportsText: "Gıda ticareti, ihracat teklifleri ve distribütör talepleri.",
-    websiteText: "Resmî ve tek web sitesi alan adımız.",
+    officeText: "Şirketin İstanbul'daki kayıtlı adresi.",
     form: {
       title: "İletişim formu",
       intro: "Yıldız işaretli tüm alanların doldurulması zorunludur.",
@@ -385,16 +392,16 @@ const tr: Dictionary = {
     hero: {
       eyebrow: "Teklif İsteyin",
       title: "Hangi konuda teklif almak istersiniz?",
-      text: "İhtiyacınıza uygun bölümü seçin. Her form, ilgili bölümün doğru yanıt verebilmesi için gereken bilgileri ister.",
+      text: "Birini seçin. Her form yalnızca yanıt vermemiz için gereken bilgileri ister.",
     },
     options: [
-      { title: "Endüstriyel ürünler, makine veya metaller", text: "Endüstriyel ürünler, makine ve ekipman, çelik ve metaller, RFQ koordinasyonu.", cta: "Endüstriyel talep formu" },
-      { title: "Gıda ve atıştırmalık ürünler", text: "Paketli gıdalar, atıştırmalıklar, özel marka, dağıtım ve ihracat teklifleri.", cta: "İhracat teklif formu" },
-      { title: "Türkiye'de iş hizmetleri", text: "Şirket kuruluş koordinasyonu, pazara giriş araştırması, iş ortağı araştırması.", cta: "İş hizmetleri formu" },
+      { title: "Endüstriyel ürünler, makine veya metaller", text: "Makine ve ekipman, çelik ve metaller, endüstriyel malzemeler.", cta: "Endüstriyel Teklif İsteyin" },
+      { title: "Gıda ve atıştırmalık ürünler", text: "ZINORA Pirinç Cipsi, paketli gıdalar, özel marka.", cta: "İhracat Teklifi İsteyin" },
+      { title: "Türkiye'de iş hizmetleri", text: "Pazar araştırması, yerel iş ortakları, şirket kuruluşu.", cta: "Projenizi Konuşalım" },
     ],
     other: {
       title: "Başka bir konu mu?",
-      text: "İş birliği önerileri veya tek bir bölüme uymayan talepler için genel iletişim formumuzu kullanın.",
+      text: "İş birliği önerileri veya diğer talepler için genel iletişim formumuzu kullanın.",
       cta: "Genel iletişim formu",
     },
   },
@@ -417,7 +424,7 @@ const tr: Dictionary = {
       specifications: { label: "Teknik özellikler", placeholder: "Kalite sınıfı, standartlar, ölçüler, toleranslar, istenen sertifikalar…" },
       deliveryDate: { label: "Hedef teslim tarihi", placeholder: "" },
       details: { label: "Ek bilgiler", placeholder: "Teslim şekli (Incoterms), varış limanı, ambalaj veya bilmemiz gereken diğer konular" },
-      foodProduct: { label: "İlgilenilen ürün", placeholder: "örn. gofret, bisküvi, kuru meyve atıştırmalıkları" },
+      foodProduct: { label: "İlgilenilen ürün", placeholder: "örn. ZINORA Rice Chips, gofret, bisküvi" },
       brandRequirement: { label: "Marka veya özel marka tercihi", placeholder: "" },
       orderQuantity: { label: "Tahmini sipariş miktarı", placeholder: "örn. 2 × 40'lık konteyner" },
       targetMarket: { label: "Hedef pazar", placeholder: "Ürünlerin satılacağı ülke veya bölge" },
@@ -429,6 +436,7 @@ const tr: Dictionary = {
     },
     options: {
       brand: {
+        zinora: "ZINORA (kendi markamız)",
         existing: "Üreticinin mevcut markası",
         privateLabel: "Özel marka (kendi markamız)",
         both: "Her ikisine de açığız",
@@ -487,7 +495,7 @@ const tr: Dictionary = {
   footer: {
     tagline:
       "Uluslararası ticaret, endüstriyel tedarik, gıda ihracatı ve seçili iş hizmetleri alanlarında faaliyet gösteren İstanbul merkezli bir şirket.",
-    divisionsTitle: "Bölümler",
+    divisionsTitle: "Neler Yapıyoruz",
     companyTitle: "Şirket",
     contactTitle: "İletişim",
     legalTitle: "Yasal",
@@ -496,6 +504,8 @@ const tr: Dictionary = {
     terms: "Kullanım Koşulları",
     cookieSettings: "Çerez ayarları",
     rights: "Tüm hakları saklıdır.",
+    registryLabel: "İstanbul Ticaret Sicil No.",
+    taxLabel: "Vergi dairesi / No.",
   },
 
   consent: {
@@ -537,13 +547,13 @@ const tr: Dictionary = {
       title: "Gizlilik Politikası ve Aydınlatma Metni",
       intro:
         "Bu metin, {{legalName}} (\"ACHIEVE GLOBAL\", \"Şirket\") tarafından {{website}} aracılığıyla toplanan kişisel verilerin nasıl işlendiğini açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") kapsamında aydınlatma metni niteliğindedir ve uygulanabildiği ölçüde AB Genel Veri Koruma Tüzüğü (\"GDPR\") dikkate alınarak hazırlanmıştır.",
-      updated: "2026-10-28",
+      updated: "2026-12-14",
       sections: [
         {
           heading: "1. Veri sorumlusu",
           paragraphs: [
             "Veri sorumlusu {{legalName}}, İstanbul, Türkiye'dir.",
-            "Merkez adresi: {{address}}. MERSİS numarası: {{mersis}}. Kişisel verilerle ilgili iletişim: {{privacyEmail}}.",
+            "Merkez adresi: {{address}}. MERSİS numarası: {{mersis}}. Ticaret sicili: {{registry}}. Vergi dairesi ve numarası: {{tax}}. Kişisel verilerle ilgili iletişim: {{privacyEmail}}.",
           ],
         },
         {
@@ -624,7 +634,7 @@ const tr: Dictionary = {
       title: "Çerez Politikası",
       intro:
         "Bu politika, {{website}} adresinin çerezleri ve yerel depolama gibi benzeri teknolojileri nasıl kullandığını ve bunları nasıl yönetebileceğinizi açıklar.",
-      updated: "2026-10-28",
+      updated: "2026-12-14",
       sections: [
         {
           heading: "1. Çerez nedir?",
@@ -651,7 +661,7 @@ const tr: Dictionary = {
         {
           heading: "4. Tercihlerinizi yönetme",
           paragraphs: [
-            "İsteğe bağlı teknolojiler sunulduğunda bunları çerez bildiriminden kabul edebilir veya reddedebilir, tercihinizi istediğiniz zaman sayfanın altındaki \"Çerez ayarları\" bağlantısından değiştirebilirsiniz. Ayrıca tarayıcı ayarlarınızdan çerezleri ve saklanan site verilerini silebilir veya engelleyebilirsiniz.",
+            "İsteğe bağlı teknolojiler sunulduğunda bunları çerez bildiriminden kabul edebilir veya reddedebilir, tercihinizi istediğiniz zaman isteğe bağlı teknolojiler etkin olduğunda sayfanın altında görünen \"Çerez ayarları\" bağlantısından değiştirebilirsiniz. Ayrıca tarayıcı ayarlarınızdan çerezleri ve saklanan site verilerini silebilir veya engelleyebilirsiniz.",
           ],
         },
         {

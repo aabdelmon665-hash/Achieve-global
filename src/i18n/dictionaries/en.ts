@@ -32,41 +32,39 @@ const en = {
   common: {
     learnMore: "Learn More",
     requestQuote: "Request a Quote",
-    exploreServices: "Explore Our Services",
+    exploreServices: "See What We Do",
     contactTeam: "Contact Our Team",
     generalInquiries: "General inquiries",
     exportsInquiries: "Exports & food trading",
     officialWebsite: "Official website",
     location: "Istanbul, Türkiye",
-    division: "Division",
-    goToForm: "Go to the inquiry form",
+    registeredOffice: "Registered office",
     lastUpdated: "Last updated",
   },
 
   home: {
     hero: {
       eyebrow: "ISTANBUL · TÜRKİYE",
-      title: "Connecting Businesses. Enabling Global Trade.",
-      text: "ACHIEVE GLOBAL supports international businesses through trade coordination, industrial sourcing, food exports, and selected business services in Türkiye.",
-      artLabel: "Illustration of trade routes extending from Türkiye",
+      title: "Industrial Sourcing, Food Exports and Business Services in Türkiye",
+      text: "Tell us what you need from Türkiye — industrial products, food for export, or support with setting up a business. We check the options and reply with the next steps.",
+      artLabel: "Globe centred on Türkiye with Istanbul marked and trade routes to Europe, the Middle East and Africa",
+      mapLabel: "ISTANBUL",
     },
     divisions: {
-      eyebrow: "Our Divisions",
-      title: "Three business divisions, one point of contact",
-      intro:
-        "Each division is focused on a distinct type of commercial requirement, so that inquiries are handled with the right context from the start.",
+      title: "What We Do",
+      intro: "Send us your requirement. We contact suppliers or partners, compare what is available and come back to you with a clear proposal.",
       items: [
         {
           title: "Industrial Trading & Sourcing",
-          text: "Sourcing coordination for industrial products, machinery, equipment, steel and metals — connecting buyers with suitable suppliers and supporting the commercial process.",
+          text: "Machinery, steel and industrial materials from Turkish suppliers, with quotations compared and delivery terms clarified.",
         },
         {
           title: "Food Trading & Export",
-          text: "Trading and export coordination for packaged foods and snacks from Türkiye, including private-label opportunities produced by independent manufacturers.",
+          text: "Our own ZINORA Rice Chips, packaged foods from Turkish producers, and private-label products made under your brand.",
         },
         {
           title: "Business Services in Türkiye",
-          text: "Selected administrative and commercial support for international entrepreneurs and companies exploring the Turkish market, in coordination with qualified professionals.",
+          text: "Market research, local partners and the practical steps of setting up a business in Türkiye.",
         },
       ],
     },
@@ -111,8 +109,8 @@ const en = {
           text: "Our role adapts to the requirement — from a single quotation request to coordinating an ongoing supply.",
         },
         {
-          title: "Multiple business divisions",
-          text: "Industrial, food and business-services requirements can be discussed with one company.",
+          title: "One team for several needs",
+          text: "Industrial sourcing, food exports and business services can be discussed with the same team.",
         },
         {
           title: "Attention to specifications",
@@ -134,7 +132,7 @@ const en = {
         "B2B focus: importers, distributors, manufacturers and industrial buyers",
         "Logistics coordinated through appropriate service providers",
       ],
-      note: "We do not operate offices outside Türkiye. Opportunities in each market are assessed case by case.",
+      note: "We work from Istanbul and assess each market case by case.",
     },
     cta: {
       title: "Looking for a Reliable Business Partner in Türkiye?",
@@ -146,18 +144,18 @@ const en = {
     meta: {
       title: "About Us — Istanbul-Based Trading Company",
       description:
-        "Learn about ACHIEVE GLOBAL, an Istanbul-based Turkish limited company focused on international trade, industrial sourcing, food trading and selected business services.",
+        "Learn about ACHIEVE GLOBAL, an Istanbul-based Turkish limited company for industrial sourcing, food exports and business services in Türkiye.",
     },
     hero: {
       eyebrow: "About Us",
       title: "A Türkiye-based company built for international business",
-      text: "ACHIEVE GLOBAL is a Türkiye-based company focused on international trade, industrial sourcing, food trading, export coordination, and selected business services.",
+      text: "ACHIEVE GLOBAL is an Istanbul-based company for industrial sourcing, food exports and business services in Türkiye.",
     },
     overview: {
       title: "Company overview",
       paragraphs: [
-        "We aim to connect commercial requirements with suitable business opportunities through clear communication, practical coordination, and long-term professional relationships.",
-        "ACHIEVE GLOBAL is registered in Istanbul as a Turkish limited company (Limited Şirket). We act as a trading and coordination partner: we work with independent manufacturers, suppliers and service providers rather than presenting their capabilities as our own.",
+        "We help international buyers and companies get what they need from Türkiye: the right supplier, a clear quotation and a practical plan for the next steps.",
+        "ACHIEVE GLOBAL is registered in Istanbul as a Turkish limited company (Limited Şirket). We work with manufacturers, suppliers and licensed professionals in Türkiye, and we own the ZINORA snack brand.",
       ],
     },
     facts: {
@@ -166,38 +164,37 @@ const en = {
         { label: "Legal name", value: "ACHIEVE GLOBAL DANIŞMANLIK VE DIŞ TİCARET LİMİTED ŞİRKETİ" },
         { label: "Legal form", value: "Limited company (Limited Şirket), Türkiye" },
         { label: "Headquarters", value: "Istanbul, Türkiye" },
-        { label: "Activities", value: "International trade, industrial sourcing, food trading & export, business services" },
+        { label: "Languages", value: "English, Turkish, Arabic" },
+        { label: "Activities", value: "Industrial sourcing, food trading & export, business services" },
       ],
     },
     divisions: {
-      title: "Our business divisions",
-      intro: "Three divisions allow us to serve different types of business requirements with the right focus.",
+      title: "What we do",
+      intro: "Industrial sourcing, food exports and business services in Türkiye.",
     },
     principles: {
-      title: "Working principles",
+      title: "How we work with clients",
       items: [
-        { title: "Transparency", text: "We are clear about our role in each transaction and about who manufactures, supplies or delivers each product or service." },
-        { title: "Accuracy", text: "We confirm specifications, quantities and terms in writing and do not promise what we cannot verify." },
-        { title: "Responsiveness", text: "Inquiries receive a considered reply, including when the answer is that we cannot help." },
-        { title: "Compliance", text: "We work within applicable trade, export and data-protection rules and expect the same of our partners." },
+        { title: "Clear roles", text: "Before work starts, we explain our role, the scope and any fees, and who makes or supplies each product." },
+        { title: "Written confirmation", text: "Specifications, quantities and terms are confirmed in writing before an order." },
+        { title: "Honest answers", text: "Every inquiry gets a considered reply about availability, timing and limits — including when we cannot help." },
+        { title: "Confidentiality", text: "Your commercial information stays confidential and is shared only with the parties your request needs." },
       ],
     },
-    relationships: {
-      title: "Our approach to customer relationships",
-      paragraphs: [
-        "We prefer to understand a client's business before proposing solutions. A sourcing request, an export inquiry or a market-entry question each starts with listening and clarifying.",
-        "Our relationships are built for the long term: we would rather decline an opportunity than enter into one that does not serve our client's interests.",
+    example: {
+      eyebrow: "Example of our work",
+      title: "ZINORA Rice Chips — from recipe to export",
+      requestTitle: "What was needed",
+      request: "A healthy rice-chips snack, produced in Türkiye under our own brand, ready to sell to importers in Europe and the Gulf.",
+      deliveredTitle: "What we delivered",
+      delivered: [
+        "A Turkish production partner and four flavours in a 60 g pack",
+        "Pack design with product names in Turkish and English",
+        "Export catalogues and price lists in English, German, Turkish and Arabic",
+        "Proforma invoice, commercial invoice and packing-list templates in four languages",
+        "An exclusive distribution agreement with an importer in the Gulf",
       ],
-    },
-    commitment: {
-      title: "Our commitment",
-      text: "We are committed to professional communication and transparent commercial coordination in every engagement.",
-      points: [
-        "Clear explanation of our role, scope and any fees before work begins",
-        "Written confirmation of requirements and agreed terms",
-        "Respect for the confidentiality of commercial information",
-        "Honest communication about availability, timing and limitations",
-      ],
+      cta: "See ZINORA on the food page",
     },
   },
 
@@ -205,99 +202,108 @@ const en = {
     meta: {
       title: "Industrial Sourcing, Machinery & Steel Trading in Türkiye",
       description:
-        "Industrial product sourcing, machinery and equipment sourcing, steel and metals trading and RFQ coordination from Istanbul, Türkiye. Submit your industrial sourcing inquiry.",
+        "Industrial product sourcing, machinery and equipment sourcing, steel and metals trading and supplier quotations from Istanbul, Türkiye. Request an industrial quote.",
     },
     hero: {
-      eyebrow: "Division A",
+      eyebrow: "Industrial Sourcing",
       title: "Industrial Trading & Sourcing Solutions",
-      text: "We help businesses explore industrial supply opportunities, identify potential suppliers, and coordinate international B2B trade requirements.",
+      text: "Machinery, steel and industrial materials from suppliers in Türkiye — sourced to your specifications.",
+      cta: "Request an Industrial Quote",
     },
     intro: {
-      title: "A trading and sourcing partner — not a manufacturer",
-      text: "ACHIEVE GLOBAL does not own factories. We coordinate transactions between qualified suppliers and international buyers: clarifying requirements, identifying potential sources, coordinating quotations and supporting the commercial process through to delivery arrangements.",
+      title: "Your sourcing partner in Türkiye",
+      text: "We help industrial buyers find suppliers, compare quotations and clarify delivery terms for machinery, steel and industrial materials.",
     },
-    sectionsTitle: "What we can coordinate",
+    sectionsTitle: "How we can help",
     items: [
       {
-        title: "Industrial product sourcing",
-        text: "Identification of potential suppliers for industrial components, materials and finished products according to your specifications.",
+        title: "Industrial products",
+        text: "We find suppliers for components, materials and finished products that match your specifications.",
       },
       {
         title: "Machinery and equipment",
-        text: "Sourcing coordination for machinery, production equipment and spare parts, including preliminary review of supplier information.",
+        text: "We source production machinery, equipment and spare parts and check supplier information before you commit.",
       },
       {
         title: "Steel and metals",
-        text: "Trading and sourcing coordination for steel and metal products, with attention to grades, standards, dimensions and mill documentation.",
+        text: "We source steel and metal products to your grade, standard and dimensions, with mill documentation.",
       },
       {
-        title: "Supplier and product inquiries",
-        text: "Preliminary supplier identification and evaluation based on available information, capacity indications and documentation.",
+        title: "Supplier Quotations",
+        text: "We compare supplier offers by price, lead time and delivery terms.",
       },
       {
-        title: "Request-for-quotation coordination",
-        text: "Preparation and coordination of RFQs, comparison of offers and clarification of commercial and technical terms.",
+        title: "Supplier checks",
+        text: "We review supplier information, capacity and documents so you know who you are buying from.",
       },
       {
-        title: "International trade coordination",
-        text: "Support with commercial negotiation, import and export coordination and shipment arrangements through appropriate logistics providers.",
+        title: "Shipment coordination",
+        text: "We coordinate export paperwork and shipment with logistics providers up to delivery.",
       },
     ],
-    notice:
-      "Product availability, pricing and lead times depend on suppliers and market conditions. Submitting an inquiry does not guarantee that a requested product can be sourced; we will tell you clearly if we cannot help.",
     form: {
-      title: "Submit an industrial inquiry",
-      intro: "Share as much detail as you can. Technical drawings or datasheets can be sent by email after we respond.",
-      submit: "Submit Industrial Inquiry",
+      title: "Request an industrial quote",
+      intro: "Send us your specifications, quantity and destination. We'll check availability with suppliers and get back to you with the next steps.",
+      note: "Technical drawings or datasheets can be sent by email after our first reply.",
+      submit: "Request an Industrial Quote",
     },
   },
 
   food: {
     meta: {
-      title: "Food & Snack Export from Türkiye — Private Label Coordination",
+      title: "Food & Snack Export from Türkiye — ZINORA, Packaged Foods, Private Label",
       description:
-        "Packaged food and snack trading and export from Türkiye, private-label coordination with independent manufacturers, and distributor and importer inquiries. Request an export quotation.",
+        "Export of ZINORA Rice Chips, packaged foods from Turkish producers and private-label products for importers and distributors. Request an export quote.",
     },
     hero: {
-      eyebrow: "Division B",
+      eyebrow: "Food & Export",
       title: "Food Trading & Export from Türkiye",
-      text: "We coordinate commercial opportunities involving packaged foods, snacks, private-label products, and international distribution.",
+      text: "For importers, distributors and retailers: our ZINORA brand, packaged foods from Turkish suppliers, or products made under your own brand.",
+      cta: "Request an Export Quote",
+    },
+    options: {
+      title: "What you can order",
+      items: [
+        { title: "ZINORA products", text: "Our own popped rice chips in four flavours, packed and documented for export.", cta: "See ZINORA" },
+        { title: "Packaged foods from Turkish suppliers", text: "Snacks and packaged foods from producers in Türkiye, chosen for your market's requirements.", cta: "Request an Export Quote" },
+        { title: "Your own brand (private label)", text: "Products made by Turkish producers under your brand, from recipe to pack design.", cta: "Request an Export Quote" },
+      ],
     },
     showcase: {
       eyebrow: "Our product brand",
       title: "ZINORA Rice Chips",
-      text: "ZINORA is our own snack brand. Importers, distributors and retailers interested in ZINORA Rice Chips can request an export quotation. Product details and documentation are shared on request.",
+      text: "Popped, triangle-shaped rice chips in four flavours, made in Türkiye. All four flavours can be combined in one container.",
       cta: "Request a ZINORA quotation",
+      catalogue: "Download the catalogue (PDF)",
+      website: "Visit zinora.com.tr",
       caption: "ZINORA Rice Chips — packaging line",
+      flavoursTitle: "Flavours",
+      flavours: ["Barbecue", "Honey & Mustard", "Cheese & Chilli", "Thyme & Olive"],
+      specsTitle: "Product and packing details",
+      specs: [
+        { label: "Product", value: "Rice chips — popped, triangle shape" },
+        { label: "Net weight", value: "60 g per bag" },
+        { label: "Bag size", value: "18 × 26 cm" },
+        { label: "Carton", value: "10 bags" },
+        { label: "Pallet", value: "88 cartons" },
+        { label: "40 ft container", value: "24 pallets · 2,112 cartons · 21,120 bags" },
+        { label: "Mixed loading", value: "All four flavours in one container" },
+        { label: "Product certificates", value: "Halal · Gluten free · Non-GMO (ZINORA Rice Chips)" },
+        { label: "Origin", value: "Made in Türkiye" },
+      ],
+      specsNote: "Ingredients, allergens, nutrition values and shelf life are printed on every pack and included in the specification sheet we send with the quotation.",
+      orderNote: "Minimum order and lead time depend on the flavours and packaging you choose, and are set in the quotation.",
     },
-    intro: {
-      title: "Connecting Turkish food producers with international buyers",
-      text: "We work with importers, distributors and retailers looking for packaged food and snack products from Türkiye, and coordinate the commercial, packaging and documentation steps involved in an export transaction.",
-    },
-    sectionsTitle: "Areas of activity",
+    sectionsTitle: "How we support your order",
     items: [
-      { title: "Packaged food and snack trading", text: "Trading of packaged food and snack products sourced from producers in Türkiye." },
-      { title: "Export opportunities", text: "Coordination of export transactions for importers and distributors in international markets." },
-      { title: "Private-label coordination", text: "Coordination of private-label product development with independent manufacturers that produce under your brand." },
-      { title: "Distributor and importer inquiries", text: "A single point of contact for distributors and importers evaluating products and supply terms." },
-      { title: "Packaging and specification coordination", text: "Clarification of recipes, packaging formats, labelling languages and shelf-life requirements with producers." },
-      { title: "Export documentation coordination", text: "Coordination of commercial and export documents with producers, forwarders and customs brokers." },
+      { title: "Specifications and packaging", text: "We agree recipe, pack format, label languages and shelf life with the producer before production." },
+      { title: "Samples", text: "You receive samples to check taste and quality before you order." },
+      { title: "Export documents", text: "We prepare the commercial and export documents with the producer, forwarder and customs broker." },
+      { title: "Loading and shipment", text: "We plan cartons, pallets and container loading and coordinate shipment from Türkiye." },
     ],
-    distinction: {
-      title: "Who makes the product",
-      intro: "We keep the roles in every transaction clear.",
-      traded: {
-        title: "Products traded by ACHIEVE GLOBAL",
-        text: "ACHIEVE GLOBAL acts as the trading company: we purchase from, or coordinate supply with, producers and sell to or coordinate with the buyer.",
-      },
-      manufactured: {
-        title: "Products made by independent production partners",
-        text: "Manufacturing, including private-label production, is carried out by independent factories. Their name, facility and responsibilities are disclosed to the buyer as appropriate for the transaction.",
-      },
-    },
     compliance: {
-      title: "Certification and market requirements",
-      text: "Certificates (for example halal, ISO or food-safety certifications) and compliance with a specific destination market's regulations depend on the individual product and producer. We confirm and share the relevant documentation for each product before an order is placed, and never assume a certification that has not been verified.",
+      title: "Certificates and market requirements",
+      text: "Tell us your destination market and certification requirements. We'll confirm which documents cover the product or production site and share the available copies before you order.",
     },
     catalog: {
       title: "Product catalogue",
@@ -307,34 +313,35 @@ const en = {
       specSheet: "Specification sheet (PDF)",
     },
     form: {
-      title: "Request an export quotation",
-      intro: "Tell us what you are looking for and where it will be sold. Requests are handled by our exports team.",
-      submit: "Request an Export Quotation",
+      title: "Request an export quote",
+      intro: "Tell us the product, quantity and destination market. Our exports team replies with prices, terms and the next steps.",
+      submit: "Request an Export Quote",
     },
   },
 
   business: {
     meta: {
-      title: "Business Services & Market-Entry Support in Türkiye",
+      title: "Business Services in Türkiye — Market Research, Partners, Company Setup",
       description:
-        "Selected administrative and commercial support for international companies and entrepreneurs in Türkiye: business establishment coordination, market research, partner research and coordination with independent professionals.",
+        "Market research, local partner search and coordination of company setup in Türkiye, working with licensed accountants, lawyers and translators.",
     },
     hero: {
-      eyebrow: "Division C",
-      title: "Business Services & Commercial Support in Türkiye",
-      text: "We coordinate selected administrative and commercial services for international entrepreneurs and businesses, subject to applicable laws and the scope agreed for each engagement.",
+      eyebrow: "Business Services",
+      title: "Business Services in Türkiye",
+      text: "We help companies research the Turkish market, identify local partners and coordinate the practical steps of setting up a business.",
+      cta: "Discuss Your Project",
     },
     intro: {
-      title: "Practical support for doing business in Türkiye",
-      text: "International companies often need a local partner to help them understand options, find counterparts and organise the practical steps. We provide that coordination and work alongside licensed accountants, lawyers, translators and other professionals where their services are required.",
+      title: "A local team for your plans in Türkiye",
+      text: "We organise the work and keep you informed in English, Turkish or Arabic. Licensed accountants, lawyers and sworn translators carry out the regulated steps.",
     },
-    sectionsTitle: "Services we may coordinate",
+    sectionsTitle: "How We Can Help",
     items: [
-      { title: "Business establishment coordination", text: "Coordination of the practical steps of setting up a company, working together with licensed professionals who carry out regulated tasks." },
-      { title: "Business research and market-entry support", text: "Background research on sectors, potential channels and general market conditions to support your decisions." },
-      { title: "Supplier and partner research", text: "Identification of potential suppliers, distributors and business partners in Türkiye." },
-      { title: "Coordination with independent professionals", text: "Introductions to and coordination with independent accountants, lawyers, sworn translators and other qualified providers." },
-      { title: "General administrative support", text: "General information and administrative assistance for international clients, within an agreed scope." },
+      { title: "Company setup coordination", text: "We organise the practical steps of setting up your company. Licensed lawyers and accountants prepare and file the legal and tax documents." },
+      { title: "Market research", text: "We research your sector, sales channels and competitors in Türkiye so you can decide where to start." },
+      { title: "Supplier and partner search", text: "We find and contact potential suppliers, distributors and partners in Türkiye." },
+      { title: "Introductions to professionals", text: "We introduce you to independent accountants, lawyers and sworn translators and coordinate their work." },
+      { title: "Administrative support", text: "We help with everyday administrative tasks within an agreed scope." },
     ],
     disclaimer: {
       title: "Important information",
@@ -346,9 +353,9 @@ const en = {
       ],
     },
     form: {
-      title: "Send a business services inquiry",
+      title: "Discuss your project",
       intro: "Briefly describe your situation and what you would like support with. We will reply with the options we can offer.",
-      submit: "Send Inquiry",
+      submit: "Discuss Your Project",
     },
   },
 
@@ -366,7 +373,7 @@ const en = {
     channelsTitle: "Email us directly",
     generalText: "General, industrial sourcing, business services and partnership inquiries.",
     exportsText: "Food trading, export quotations and distributor inquiries.",
-    websiteText: "Our official and only website domain.",
+    officeText: "Company registration address in Istanbul.",
     form: {
       title: "Contact form",
       intro: "All fields marked with an asterisk are required.",
@@ -383,16 +390,16 @@ const en = {
     hero: {
       eyebrow: "Request a Quote",
       title: "What would you like a quotation for?",
-      text: "Choose the division that matches your requirement. Each form asks for the details that division needs to respond accurately.",
+      text: "Choose one. Each form asks only for the details we need to reply.",
     },
     options: [
-      { title: "Industrial products, machinery or metals", text: "Industrial products, machinery and equipment, steel and metals, RFQ coordination.", cta: "Industrial inquiry form" },
-      { title: "Food and snack products", text: "Packaged foods, snacks, private label, distribution and export quotations.", cta: "Export quotation form" },
-      { title: "Business services in Türkiye", text: "Business establishment coordination, market-entry research, partner research.", cta: "Business services form" },
+      { title: "Industrial products, machinery or metals", text: "Machinery and equipment, steel and metals, industrial materials.", cta: "Request an Industrial Quote" },
+      { title: "Food and snack products", text: "ZINORA Rice Chips, packaged foods, private label.", cta: "Request an Export Quote" },
+      { title: "Business services in Türkiye", text: "Market research, local partners, company setup.", cta: "Discuss Your Project" },
     ],
     other: {
       title: "Something else?",
-      text: "For partnership proposals or requests that do not fit a single division, use our general contact form.",
+      text: "For partnership proposals or other requests, use our general contact form.",
       cta: "General contact form",
     },
   },
@@ -415,7 +422,7 @@ const en = {
       specifications: { label: "Technical specifications", placeholder: "Grades, standards, dimensions, tolerances, certifications required…" },
       deliveryDate: { label: "Target delivery date", placeholder: "" },
       details: { label: "Additional details", placeholder: "Incoterms, destination port, packaging or anything else we should know" },
-      foodProduct: { label: "Product of interest", placeholder: "e.g. wafers, biscuits, dried fruit snacks" },
+      foodProduct: { label: "Product of interest", placeholder: "e.g. ZINORA Rice Chips, wafers, biscuits" },
       brandRequirement: { label: "Brand or private-label requirement", placeholder: "" },
       orderQuantity: { label: "Estimated order quantity", placeholder: "e.g. 2 × 40ft containers" },
       targetMarket: { label: "Target market", placeholder: "Country or region where the products will be sold" },
@@ -427,6 +434,7 @@ const en = {
     },
     options: {
       brand: {
+        zinora: "ZINORA (our brand)",
         existing: "Existing manufacturer brand",
         privateLabel: "Private label (our own brand)",
         both: "Open to both",
@@ -485,7 +493,7 @@ const en = {
   footer: {
     tagline:
       "An Istanbul-based company for international trade, industrial sourcing, food export and selected business services.",
-    divisionsTitle: "Divisions",
+    divisionsTitle: "What We Do",
     companyTitle: "Company",
     contactTitle: "Contact",
     legalTitle: "Legal",
@@ -494,6 +502,8 @@ const en = {
     terms: "Terms of Use",
     cookieSettings: "Cookie settings",
     rights: "All rights reserved.",
+    registryLabel: "Istanbul Trade Registry No.",
+    taxLabel: "Tax office / No.",
   },
 
   consent: {
@@ -535,13 +545,13 @@ const en = {
       title: "Privacy Policy",
       intro:
         "This Privacy Policy explains how {{legalName}} (\"ACHIEVE GLOBAL\", \"we\") processes personal data collected through {{website}}. It is provided as a privacy notice (aydınlatma metni) under Turkish Law No. 6698 on the Protection of Personal Data (\"KVKK\") and, where applicable, the EU General Data Protection Regulation (\"GDPR\").",
-      updated: "2026-10-28",
+      updated: "2026-12-14",
       sections: [
         {
           heading: "1. Data controller",
           paragraphs: [
             "The data controller is {{legalName}}, Istanbul, Türkiye.",
-            "Registered address: {{address}}. MERSIS number: {{mersis}}. Contact for privacy matters: {{privacyEmail}}.",
+            "Registered address: {{address}}. MERSIS number: {{mersis}}. Trade registry: {{registry}}. Tax office and number: {{tax}}. Contact for privacy matters: {{privacyEmail}}.",
           ],
         },
         {
@@ -622,7 +632,7 @@ const en = {
       title: "Cookie Policy",
       intro:
         "This policy explains how {{website}} uses cookies and similar technologies such as local storage, and how you can control them.",
-      updated: "2026-10-28",
+      updated: "2026-12-14",
       sections: [
         {
           heading: "1. What are cookies?",
@@ -649,7 +659,7 @@ const en = {
         {
           heading: "4. Managing your choices",
           paragraphs: [
-            "Where optional technologies are offered, you can accept or reject them in the cookie banner and change your choice at any time through the \"Cookie settings\" link in the footer. You can also delete or block cookies and stored site data in your browser settings.",
+            "Where optional technologies are offered, you can accept or reject them in the cookie banner and change your choice at any time through the \"Cookie settings\" link, which appears in the footer whenever optional technologies are active. You can also delete or block cookies and stored site data in your browser settings.",
           ],
         },
         {
