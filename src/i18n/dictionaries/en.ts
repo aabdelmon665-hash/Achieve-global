@@ -139,7 +139,7 @@ const en = {
     producers: {
       eyebrow: "For Manufacturers",
       title: "Are you a manufacturer in Türkiye?",
-      text: "We help Turkish manufacturers find importers and distributors abroad and grow their export sales.",
+      text: "We already work with importers and distributors abroad, especially in the Gulf. We can present your products to them and grow your export sales.",
       cta: "Export sales for manufacturers",
     },
     cta: {
@@ -386,6 +386,17 @@ const en = {
         "Catalogues and price lists exist only in Turkish",
         "Fairs and ads bring contacts, but few of them turn into orders",
         "No one on the team speaks the buyer's language and follows the process",
+      ],
+    },
+    network: {
+      eyebrow: "Our buyer network",
+      title: "We don't start from zero",
+      text: "Our team has years of experience selling and exporting food and snack products to many countries, especially in the Gulf. We already work with importers and distributors who are looking for new products from Türkiye, and we can present your products to them right away.",
+      points: [
+        "Export experience to many countries, especially the Gulf",
+        "Importers, distributors and wholesalers we already work with",
+        "A list of potential buyers we can contact with your products from day one",
+        "Direct communication in Arabic, English and Turkish",
       ],
     },
     servicesTitle: "What we do for you",

@@ -50,7 +50,25 @@ export default async function ProducersPage({ params }: Props) {
         </div>
       </section>
 
-      <section aria-labelledby="services-title" className="pb-16 lg:pb-20">
+      <section aria-labelledby="network-title" className="on-dark bg-navy-900 py-16 text-white lg:py-20">
+        <div className="container-page grid gap-12 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-6">
+            <p className="eyebrow">{p.network.eyebrow}</p>
+            <h2 id="network-title" className="mt-4 text-3xl font-semibold tracking-tight !text-white sm:text-4xl">{p.network.title}</h2>
+            <p className="mt-5 text-lg leading-relaxed text-white/75">{p.network.text}</p>
+          </div>
+          <ul className="grid gap-4 sm:grid-cols-2 lg:col-span-6">
+            {p.network.points.map((pt) => (
+              <li key={pt} className="flex items-start gap-3 border border-line-dark bg-white/5 p-5">
+                <Icon name="check" className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
+                <span className="leading-relaxed text-white/90">{pt}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="services-title" className="py-16 lg:py-20">
         <div className="container-page">
           <h2 id="services-title" className="mb-10 text-2xl font-semibold tracking-tight">{p.servicesTitle}</h2>
           <ServiceList items={p.items} />

@@ -141,7 +141,7 @@ const tr: Dictionary = {
     producers: {
       eyebrow: "Üreticiler İçin",
       title: "Türkiye'de üretici misiniz?",
-      text: "Türk üreticilerin yurt dışında ithalatçı ve distribütör bulmasına ve ihracat satışlarını artırmasına yardımcı oluyoruz.",
+      text: "Başta Körfez olmak üzere yurt dışındaki ithalatçı ve distribütörlerle zaten çalışıyoruz. Ürünlerinizi onlara sunabilir, ihracat satışlarınızı artırabiliriz.",
       cta: "Üreticiler için ihracat satışı",
     },
     cta: {
@@ -388,6 +388,17 @@ const tr: Dictionary = {
         "Katalog ve fiyat listeleri sadece Türkçe",
         "Fuar ve reklamlardan iletişim geliyor ama siparişe dönüşmüyor",
         "Ekipte alıcının dilini konuşan ve süreci takip eden kimse yok",
+      ],
+    },
+    network: {
+      eyebrow: "Alıcı ağımız",
+      title: "Sıfırdan başlamıyoruz",
+      text: "Ekibimizin, başta Körfez ülkeleri olmak üzere birçok ülkeye gıda ve atıştırmalık satışı ve ihracatında yılların deneyimi var. Türkiye'den yeni ürün arayan ithalatçı ve distribütörlerle zaten çalışıyoruz ve ürünlerinizi onlara hemen sunabiliriz.",
+      points: [
+        "Başta Körfez olmak üzere birçok ülkeye ihracat deneyimi",
+        "Halihazırda çalıştığımız ithalatçı, distribütör ve toptancılar",
+        "Ürünlerinizi ilk günden sunabileceğimiz potansiyel alıcı listesi",
+        "Arapça, İngilizce ve Türkçe doğrudan iletişim",
       ],
     },
     servicesTitle: "Sizin için neler yapıyoruz",
