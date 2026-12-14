@@ -3,7 +3,7 @@ const en = {
     siteName: "ACHIEVE GLOBAL",
     titleSuffix: "ACHIEVE GLOBAL",
     home: {
-      title: "International Trading & Business Services Company in Türkiye",
+      title: "Industrial Sourcing, Food Exports & Business Services in Türkiye",
       description:
         "ACHIEVE GLOBAL is an Istanbul-based trading company coordinating industrial sourcing, food exports from Türkiye and selected business services for international companies.",
     },

@@ -5,7 +5,7 @@ const ar: Dictionary = {
     siteName: "ACHIEVE GLOBAL",
     titleSuffix: "ACHIEVE GLOBAL",
     home: {
-      title: "شركة تجارة دولية وخدمات أعمال في تركيا",
+      title: "التوريد الصناعي وتصدير الأغذية وخدمات الأعمال في تركيا",
       description:
         "ACHIEVE GLOBAL شركة تجارية مقرها إسطنبول، تنسّق التوريد الصناعي وتصدير المنتجات الغذائية من تركيا وتقدّم خدمات أعمال مختارة للشركات الدولية.",
     },
