@@ -195,7 +195,7 @@ const tr: Dictionary = {
       eyebrow: "Çalışmamızdan bir örnek",
       title: "ZINORA Pirinç Cipsi — reçeteden ihracata",
       requestTitle: "İhtiyaç",
-      request: "Türkiye'de kendi markamızla üretilen, Avrupa ve Körfez'deki ithalatçılara satışa hazır sağlıklı bir pirinç cipsi.",
+      request: "Türkiye'de kendi markamızla üretilen, Avrupa ve Körfez'deki ithalatçılara satışa hazır, ilave şeker içermeyen çıtır bir pirinç cipsi.",
       deliveredTitle: "Teslim ettiklerimiz",
       delivered: [
         "Türkiye'de bir üretim ortağı ve 60 g pakette dört lezzet",
@@ -298,7 +298,7 @@ const tr: Dictionary = {
         { label: "Palet", value: "88 koli" },
         { label: "40 ft konteyner", value: "24 palet · 2.112 koli · 21.120 paket" },
         { label: "Karışık yükleme", value: "Dört lezzet tek konteynerde" },
-        { label: "Ürün sertifikaları", value: "Helal · Glutensiz · GDO'suz (ZINORA Pirinç Cipsi)" },
+        { label: "Ambalajda", value: "Glutensiz · İlave şeker içermez · Lif kaynağı · Trans yağ içermez (ZINORA Pirinç Cipsi)" },
         { label: "Menşei", value: "Türkiye'de üretilmiştir" },
       ],
       specsNote: "İçindekiler, alerjenler, besin değerleri ve raf ömrü her paketin üzerinde yazılıdır ve teklifle birlikte gönderdiğimiz ürün özellik belgesinde yer alır.",

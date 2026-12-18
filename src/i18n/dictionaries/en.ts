@@ -193,7 +193,7 @@ const en = {
       eyebrow: "Example of our work",
       title: "ZINORA Rice Chips — from recipe to export",
       requestTitle: "What was needed",
-      request: "A healthy rice-chips snack, produced in Türkiye under our own brand, ready to sell to importers in Europe and the Gulf.",
+      request: "Crunchy rice chips with no added sugar, produced in Türkiye under our own brand, ready to sell to importers in Europe and the Gulf.",
       deliveredTitle: "What we delivered",
       delivered: [
         "A Turkish production partner and four flavours in a 60 g pack",
@@ -272,7 +272,7 @@ const en = {
     options: {
       title: "What you can order",
       items: [
-        { title: "ZINORA products", text: "Our own popped rice chips in four flavours, packed and documented for export.", cta: "See ZINORA" },
+        { title: "ZINORA products", text: "Our own air-popped rice chips in four flavours, packed and documented for export.", cta: "See ZINORA" },
         { title: "Packaged foods from Turkish suppliers", text: "Snacks and packaged foods from producers in Türkiye, chosen for your market's requirements.", cta: "Request an Export Quote" },
         { title: "Your own brand (private label)", text: "Products made by Turkish producers under your brand, from recipe to pack design.", cta: "Request an Export Quote" },
       ],
@@ -280,7 +280,7 @@ const en = {
     showcase: {
       eyebrow: "Our product brand",
       title: "ZINORA Rice Chips",
-      text: "Popped, triangle-shaped rice chips in four flavours, made in Türkiye. All four flavours can be combined in one container.",
+      text: "Air-popped, triangle-shaped rice chips in four flavours, made in Türkiye. All four flavours can be combined in one container.",
       cta: "Request a ZINORA quotation",
       catalogue: "Download the catalogue (PDF)",
       website: "Visit zinora.com.tr",
@@ -289,14 +289,14 @@ const en = {
       flavours: ["Barbecue", "Honey & Mustard", "Cheese & Chilli", "Thyme & Olive"],
       specsTitle: "Product and packing details",
       specs: [
-        { label: "Product", value: "Rice chips — popped, triangle shape" },
+        { label: "Product", value: "Rice chips — air-popped, triangle shape" },
         { label: "Net weight", value: "60 g per bag" },
         { label: "Bag size", value: "18 × 26 cm" },
         { label: "Carton", value: "10 bags" },
         { label: "Pallet", value: "88 cartons" },
         { label: "40 ft container", value: "24 pallets · 2,112 cartons · 21,120 bags" },
         { label: "Mixed loading", value: "All four flavours in one container" },
-        { label: "Product certificates", value: "Halal · Gluten free · Non-GMO (ZINORA Rice Chips)" },
+        { label: "On the pack", value: "Gluten free · No added sugar · Source of fibre · Non GMO · No trans fat (ZINORA Rice Chips)" },
         { label: "Origin", value: "Made in Türkiye" },
       ],
       specsNote: "Ingredients, allergens, nutrition values and shelf life are printed on every pack and included in the specification sheet we send with the quotation.",
