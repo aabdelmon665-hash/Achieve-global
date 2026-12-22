@@ -2,7 +2,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import { ZinoraQuoteButton } from "./ZinoraQuoteButton";
 
-const packs = ["bbq", "honey", "cheese", "thyme"] as const;
+const packs = ["bbq", "honey", "cheese", "oregano"] as const;
 const catalogueLang: Record<Locale, string> = { en: "EN", tr: "TR", ar: "AR" };
 
 /** Product section for the company's own brand, ZINORA: packs, specifications and quote. */
@@ -21,7 +21,7 @@ export function ZinoraShowcase({ locale, dict }: { locale: Locale; dict: Diction
                     src={`/images/zinora/${p}.webp`}
                     alt={`ZINORA Rice Chips — ${s.flavours[i]}, 60 g`}
                     width={560}
-                    height={720}
+                    height={805}
                     loading="lazy"
                     decoding="async"
                     className="h-auto w-full max-w-[210px] drop-shadow-[0_12px_18px_rgba(20,36,58,0.18)]"

@@ -286,7 +286,7 @@ const en = {
       website: "Visit zinora.com.tr",
       caption: "ZINORA Rice Chips — packaging line",
       flavoursTitle: "Flavours",
-      flavours: ["Barbecue", "Honey & Mustard", "Cheese & Chilli", "Thyme & Olive"],
+      flavours: ["Barbecue", "Honey & Mustard", "Cheese & Chilli", "Oregano & Olive"],
       specsTitle: "Product and packing details",
       specs: [
         { label: "Product", value: "Rice chips — air-popped, triangle shape" },
