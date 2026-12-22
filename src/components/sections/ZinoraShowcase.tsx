@@ -21,7 +21,7 @@ export function ZinoraShowcase({ locale, dict }: { locale: Locale; dict: Diction
                     src={`/images/zinora/${p}.webp`}
                     alt={`ZINORA Rice Chips — ${s.flavours[i]}, 60 g`}
                     width={560}
-                    height={805}
+                    height={720}
                     loading="lazy"
                     decoding="async"
                     className="h-auto w-full max-w-[210px] drop-shadow-[0_12px_18px_rgba(20,36,58,0.18)]"
